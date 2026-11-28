@@ -1447,6 +1447,79 @@ export const guides = [
       { label: "iPhone 15 Pro Screen Replacement", href: "/iphone/15-pro/screen-replacement" },
       { label: "iPhone 14 Screen Replacement", href: "/iphone/14/screen-replacement" },
       { label: "iPhone 13 Screen Replacement", href: "/iphone/13/screen-replacement" },
+      { label: "iPhone 11 Screen Replacement Cost Guide", href: "/guides/iphone-11-screen-replacement-cost-malaysia" },
+      { label: "All iPhone Repairs", href: "/iphone" },
+    ],
+  },
+  {
+    slug: "iphone-11-screen-replacement-cost-malaysia",
+    category: "cost-guide",
+    datePublished: "2026-11-29",
+    dateModified: "2026-11-29",
+    title: "iPhone 11 Screen Replacement Cost in Malaysia (2026)",
+    metaTitle: "iPhone 11 Screen Replacement Price Malaysia 2026 | Fix It Jerry KL",
+    metaDescription:
+      "iPhone 11, 11 Pro and 11 Pro Max screen replacement in Malaysia costs RM 250–420. Part grades, signs you need one and how long it takes in KL.",
+    intro:
+      "The iPhone 11 is still one of the most common phones we open in our KL shop, and a cracked screen is the usual reason. Here's what an iPhone 11, 11 Pro or 11 Pro Max screen replacement costs in Malaysia, which part grade makes sense for each model, and what to check before you pay.",
+    sections: [
+      {
+        heading: "iPhone 11 Series Screen Replacement Cost",
+        content: [
+          "iPhone 11 / 11 Pro / 11 Pro Max: RM 250 – RM 420",
+          "The iPhone 11 uses an LCD, so it sits at the lower end of the range.",
+          "The 11 Pro and 11 Pro Max use OLED panels, so they sit toward the upper end, especially with a soft OLED or original-grade part.",
+          "We quote the exact price after a free check, before any work starts.",
+        ],
+      },
+      {
+        heading: "Signs your iPhone 11 screen needs replacing",
+        content: [
+          "Cracked glass, even if touch still works. Cracks spread and let dust and moisture in.",
+          "Lines, flicker or a green tint after a drop.",
+          "Black spots or a patch that keeps growing.",
+          "Touch that misses taps or types on its own (ghost touch).",
+          "The screen stays black while the phone still rings or vibrates.",
+        ],
+      },
+      {
+        heading: "Which part grade to pick",
+        content: [
+          "iPhone 11 (LCD): a good aftermarket LCD looks close to the original, so most owners pick it to keep the cost down.",
+          "iPhone 11 Pro / Pro Max (OLED): an aftermarket LCD makes blacks look grey and the screen sit slightly thicker. A soft OLED keeps the colours and brightness close to stock.",
+          "Original-grade panels cost the most and look and feel like the factory screen.",
+          "We show you the options side by side before you decide.",
+        ],
+      },
+      {
+        heading: "Will True Tone and Face ID still work?",
+        content:
+          "Face ID is not affected by a screen replacement done properly, because the Face ID sensors stay in the phone. We transfer the original screen data where possible so True Tone keeps working. iOS will show a 'genuine display' notice in Settings after any third-party screen change. It does not change how the phone works.",
+      },
+      {
+        heading: "How the repair works",
+        content: [
+          "We check the phone first: Face ID, cameras, speakers, charging and the frame. A bent frame changes the quote, so we tell you before we start.",
+          "We open the phone from the front, disconnect the battery and move the earpiece and sensor parts to the new screen.",
+          "The new screen goes in with fresh adhesive so the phone seals properly again.",
+          "We test touch, brightness, True Tone, Face ID and the front camera before handover.",
+        ],
+      },
+      {
+        heading: "Is it worth fixing an iPhone 11?",
+        content:
+          "Usually yes, if the rest of the phone works well. A RM 250–420 screen costs far less than a newer iPhone. Check the battery health in Settings first: if it is below about 80%, ask us to replace the battery in the same visit (RM 180–280 for the iPhone 11 series), since the phone is already open.",
+      },
+      {
+        heading: "How long does it take?",
+        content:
+          "30 to 45 minutes for most iPhone 11 screens. WhatsApp us your exact model and the part grade you want, and we'll confirm the screen is in stock before you come in. Walk-ins are fine.",
+      },
+    ],
+    relatedServices: [
+      { label: "iPhone 11 Screen Replacement", href: "/iphone/11/screen-replacement" },
+      { label: "iPhone Screen Replacement Cost Guide", href: "/guides/iphone-screen-replacement-cost-malaysia" },
+      { label: "iPhone Battery Replacement Cost Guide", href: "/guides/iphone-battery-replacement-cost-malaysia" },
       { label: "All iPhone Repairs", href: "/iphone" },
     ],
   },
