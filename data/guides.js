@@ -1895,6 +1895,83 @@ export const guides = [
       { label: "iPhone 14 Back Glass Repair", href: "/iphone/14/back-glass-repair" },
       { label: "iPhone 15 Back Glass Repair", href: "/iphone/15/back-glass-repair" },
       { label: "Samsung S23 Back Glass Repair", href: "/samsung/s23/back-glass-repair" },
+      { label: "iPhone Back Glass Cost by Model", href: "/guides/iphone-back-glass-replacement-cost-malaysia" },
+    ],
+  },
+  {
+    slug: "iphone-back-glass-replacement-cost-malaysia",
+    category: "cost-guide",
+    datePublished: "2026-11-30",
+    dateModified: "2026-11-30",
+    title: "iPhone Back Glass Replacement Cost in Malaysia (2026)",
+    metaTitle: "iPhone Back Glass Replacement Price Malaysia 2026 | Fix It Jerry KL",
+    metaDescription:
+      "iPhone back glass replacement in Malaysia costs RM 180–450. Prices for iPhone 11 to 16, including iPhone 13, plus how laser removal works in KL.",
+    intro:
+      "A cracked iPhone back is the repair people put off longest, because the phone still works. The trouble starts when glass flakes off, the crack reaches the camera ring, or wireless charging stops. Here's what an iPhone back glass replacement costs in Malaysia for each series, with the iPhone 13 broken out because it's the model we're asked about most.",
+    sections: [
+      {
+        heading: "iPhone Back Glass Replacement Cost by Model",
+        content: [
+          "iPhone 11 / 11 Pro / 11 Pro Max: RM 180 – RM 280",
+          "iPhone 12 / 12 mini / 12 Pro / 12 Pro Max: RM 180 – RM 280",
+          "iPhone 13 / 13 mini / 13 Pro / 13 Pro Max: RM 220 – RM 350",
+          "iPhone 14 / 14 Plus / 14 Pro / 14 Pro Max: RM 220 – RM 350",
+          "iPhone 15 / 15 Plus / 15 Pro / 15 Pro Max: RM 280 – RM 450",
+          "iPhone 16 / 16 Plus / 16 Pro / 16 Pro Max: RM 280 – RM 450",
+          "Pro and Pro Max models sit toward the upper end of each range. A damaged wireless charging coil adds about RM 80 – RM 150.",
+          "We quote the exact price after a free check, before any work starts.",
+        ],
+      },
+      {
+        heading: "iPhone 13 back glass replacement cost",
+        content: [
+          "iPhone 13 and 13 mini: toward the lower end of RM 220 – RM 350.",
+          "iPhone 13 Pro and 13 Pro Max: toward the upper end, because the larger camera bump makes the glass around the lens ring harder to clear.",
+          "If the camera lens cover is cracked too, we replace it in the same visit and include it in the quote.",
+        ],
+      },
+      {
+        heading: "Signs you should replace the back glass",
+        content: [
+          "Glass is flaking or sharp at the edges. Small shards can cut fingers and scratch pockets.",
+          "The crack runs into the camera ring, which can let dust behind the lenses.",
+          "Wireless or MagSafe charging stopped working after the drop.",
+          "You want to keep water resistance. A cracked back no longer seals the phone.",
+          "You plan to sell or trade in the phone. A cracked back cuts its resale value.",
+        ],
+      },
+      {
+        heading: "How the repair works",
+        content: [
+          "We check the phone first: charging, wireless charging, cameras, flash and the frame. A bent frame changes the quote, so we tell you before we start.",
+          "A laser machine burns away the adhesive under the old glass so the pieces lift off the frame cleanly.",
+          "We clean the frame, test the wireless charging coil and fit a new back glass with fresh adhesive.",
+          "We test wireless charging, the cameras and the flash before handover.",
+        ],
+      },
+      {
+        heading: "Back glass or full housing?",
+        content:
+          "Laser removal keeps your original frame and colour, and it costs less. A full housing swap only makes sense when the frame itself is bent or badly dented. We check the frame first and recommend the cheaper option when it will do the job.",
+      },
+      {
+        heading: "Is it worth fixing?",
+        content:
+          "Usually yes. RM 180 – RM 450 is a small share of what a replacement iPhone costs, and a repaired back keeps the phone's trade-in value up. If your battery health is below about 80%, ask us to replace the battery in the same visit, since the phone is already in for service.",
+      },
+      {
+        heading: "How long does it take?",
+        content:
+          "Two to three hours for most iPhone back glass jobs, depending on how badly the glass is shattered. Same-day. WhatsApp us your exact model and a photo of the back, and we'll confirm the part is in stock before you come in.",
+      },
+    ],
+    relatedServices: [
+      { label: "iPhone 13 Back Glass Repair", href: "/iphone/13/back-glass-repair" },
+      { label: "iPhone 14 Pro Max Back Glass Repair", href: "/iphone/14-pro-max/back-glass-repair" },
+      { label: "Phone Back Glass Cost Guide", href: "/guides/phone-back-glass-replacement-cost-malaysia" },
+      { label: "iPhone Battery Replacement Cost Guide", href: "/guides/iphone-battery-replacement-cost-malaysia" },
+      { label: "All iPhone Repairs", href: "/iphone" },
     ],
   },
   {
