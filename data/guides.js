@@ -3001,11 +3001,85 @@ export const guides = [
       },
     ],
     relatedServices: [
-      { label: "Nintendo Switch Charging Port Repair", href: "/devices/nintendo_switch/switch-housing" },
+      { label: "PS5 Repair Cost", href: "/guides/ps5-repair-cost-malaysia" },
+      { label: "Nintendo Switch Charging Port Repair", href: "/devices/nintendo_switch/switch-wifi-charging-port" },
       { label: "Nintendo Switch Joy-Con Repair", href: "/devices/nintendo_switch/switch-joycon-parts" },
       { label: "Nintendo Switch Fan Replacement", href: "/devices/nintendo_switch/switch-fan" },
       { label: "Nintendo Switch Repair Cost", href: "/guides/nintendo-switch-repair-cost-malaysia" },
       { label: "All Repairs We Cover", href: "/phone-repair" },
+    ],
+  },
+  {
+    slug: "ps5-repair-cost-malaysia",
+    category: "cost-guide",
+    datePublished: "2026-12-01",
+    dateModified: "2026-12-01",
+    title: "PS5 Repair Cost in Malaysia (2026)",
+    metaTitle: "PS5 Repair Cost Malaysia 2026 | Fix It Jerry KL",
+    metaDescription:
+      "PS5 repair in Malaysia: power supply RM 250–500, HDMI port RM 250–450, fan RM 180–350, repaste RM 150–300. Fix It Jerry KL prices and fixes.",
+    intro:
+      "A PS5 that won't turn on, shows no picture or sounds like a jet engine can usually be repaired for a fraction of a new console. The price depends on which part failed. Here's what each PS5 repair costs in Malaysia, the symptom that points to each one, and the checks worth trying at home first.",
+    sections: [
+      {
+        heading: "PS5 Repair Cost in Malaysia",
+        content: [
+          "Power supply (PSU) replacement: RM 250 – RM 500",
+          "HDMI port replacement: RM 250 – RM 450",
+          "Fan replacement: RM 180 – RM 350",
+          "Heatsink service and thermal paste / liquid metal reapplication: RM 150 – RM 300",
+          "Disc drive repair or replacement: RM 180 – RM 400",
+          "Board-level or liquid damage repair: RM 300 – RM 600",
+        ],
+      },
+      {
+        heading: "Which Repair Does Your PS5 Need?",
+        content: [
+          "No light and no fan when you press power: power supply, or a fault on the board.",
+          "Powers on, beeps or clicks, then shuts off straight away: power supply.",
+          "A burning smell or buzzing from inside the console: power supply. Unplug it and stop using it.",
+          "Console is on but the TV says no signal: HDMI port, or the HDMI chip behind it.",
+          "Loud fan even in the menus, or grinding and rattling: fan.",
+          "Shuts down or stutters after a long session, or shows an overheating warning: heatsink service and repaste.",
+          "Discs won't read, won't go in or won't eject: disc drive.",
+        ],
+      },
+      {
+        heading: "Quick Checks Before You Pay for a Repair",
+        content: [
+          "For no power, try a different wall socket and a known good power cable. The PS5 uses a standard figure-8 cable.",
+          "Hold the power button for about 7 seconds until it beeps twice to start in Safe Mode. If Safe Mode works, the fault is likely software.",
+          "For no picture, try another HDMI cable and another TV input. Then shine a light into the HDMI port and look for bent or missing pins.",
+          "For heat and noise, give the console 10 cm of space on every side and keep it off carpet. Clean the dust ports if your model has them.",
+          "For a disc that won't eject, use the manual eject screw at the back of the disc drive with the console unplugged.",
+        ],
+      },
+      {
+        heading: "Why the PS5 Power Supply and HDMI Port Fail",
+        content:
+          "The power supply sits inside the console and takes the full load of every gaming session. Power surges, heat and age wear out its parts, and a failing unit often clicks or shuts down a second after start-up. The HDMI port fails for a simpler reason: a cable pulled at an angle, or a console moved while plugged in, bends or snaps the pins. If the knock also damaged the HDMI chip on the board, that's a second repair, which is why we check before quoting.",
+      },
+      {
+        heading: "How PS5 Repair Works",
+        content:
+          "We test the console first to find out whether the fault is the power supply, the board or the power from the wall, then quote before any work begins. A power supply is swapped for a matched unit for the disc or digital edition. HDMI ports are soldered to the board, so replacing one needs micro-soldering and a check of the surrounding traces. For heat problems, we clear the dust, replace the old compound and worn thermal pads, and reseat the heatsink. Every repair ends with boot, load and gameplay tests before you collect it.",
+      },
+      {
+        heading: "Is It Worth Repairing a PS5?",
+        content:
+          "A new PS5 costs RM 2,000–3,000, so a single repair at RM 150–500 is usually worth it. Your games and saves are another reason. Data on the console's internal drive stays on the drive through a power supply, fan or HDMI repair, and only saves backed up to PS Plus cloud storage carry over to a new console. Severe liquid damage that has corroded several chips is where replacing can make more sense, and we'll tell you honestly before you spend.",
+      },
+      {
+        heading: "How Long Does It Take?",
+        content:
+          "Heatsink service and repaste takes 1–2 days, and so does a fan replacement. Power supply replacement takes 1–3 days. HDMI port and board-level repairs take 1–3 days because they need micro-soldering and a stress test after the repair.",
+      },
+    ],
+    relatedServices: [
+      { label: "PS5 Power Supply Replacement", href: "/devices/ps5/ps5-power-supply" },
+      { label: "PS5 Fan Replacement", href: "/devices/ps5/ps5-fan" },
+      { label: "PS5 Heatsink Reapplication", href: "/devices/ps5/ps5-heatsink" },
+      { label: "Game Console Repair Cost", href: "/guides/game-console-repair-cost-malaysia" },
     ],
   },
   {
