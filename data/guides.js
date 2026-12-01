@@ -2078,6 +2078,7 @@ export const guides = [
       { label: "iPhone Camera Repair", href: "/iphone/15-pro/camera-repair" },
       { label: "Samsung Camera Repair", href: "/samsung/s24-ultra/camera-repair" },
       { label: "Smartphone Camera Repair", href: "/devices/smartphone/camera" },
+      { label: "Digital Camera Repair Cost", href: "/guides/digital-camera-repair-cost-malaysia" },
     ],
   },
   {
@@ -3080,6 +3081,74 @@ export const guides = [
       { label: "PS5 Fan Replacement", href: "/devices/ps5/ps5-fan" },
       { label: "PS5 Heatsink Reapplication", href: "/devices/ps5/ps5-heatsink" },
       { label: "Game Console Repair Cost", href: "/guides/game-console-repair-cost-malaysia" },
+    ],
+  },
+  {
+    slug: "digital-camera-repair-cost-malaysia",
+    category: "cost-guide",
+    datePublished: "2026-12-02",
+    dateModified: "2026-12-02",
+    title: "Digital Camera Repair Cost in Malaysia (2026)",
+    metaTitle: "Digital Camera Repair Cost Malaysia 2026 | Fix It Jerry KL",
+    metaDescription:
+      "Digital camera repair in Malaysia: LCD screen RM 150–400, SD card slot RM 120–300. Prices, symptoms and quick checks for digicams, DSLRs and mirrorless.",
+    intro:
+      "Old digicams are back in fashion, and so are their faults: cracked rear screens, dead displays and card slots that stop reading. Most of these are fixable for far less than a replacement body. Here's what digital camera repair costs in Malaysia, how to tell which part has failed, and what to check before you bring it in.",
+    sections: [
+      {
+        heading: "Digital Camera Repair Cost in Malaysia",
+        content: [
+          "LCD screen replacement (cracked, black, lines or dead pixels): RM 150 – RM 400",
+          "SD card slot repair or replacement (card error, bent pins): RM 120 – RM 300",
+          "Other faults (won't power on, lens error, buttons): quoted after a free diagnosis",
+        ],
+      },
+      {
+        heading: "Which Repair Does Your Camera Need?",
+        content: [
+          "Rear screen cracked, shattered or deeply scratched: LCD screen replacement.",
+          "Screen is black, white or flickering, but the camera still takes photos: usually the LCD panel or its ribbon cable.",
+          "Lines, dead pixels or odd colours on the screen only: LCD panel. If the same marks show up in your photos, the sensor or board is at fault instead.",
+          "Touch stops responding while the image looks fine: the touch layer of the screen assembly.",
+          "\"No card\" or \"card error\" with a card that works in other devices: SD card slot.",
+          "Card won't lock in, keeps popping out, or you can see bent pins: SD card slot.",
+        ],
+      },
+      {
+        heading: "Quick Checks Before You Pay for a Repair",
+        content: [
+          "For a black screen, look through the viewfinder or connect the camera to a TV over HDMI. If the image shows there, the camera works and only the screen side has failed.",
+          "Press the display or info button a few times. Many cameras switch the rear screen off when the viewfinder is in use or the display mode is set to off.",
+          "Charge the battery fully, or try a second battery. A weak battery causes shutdowns that look like a screen or board fault.",
+          "For card errors, try a different card, then format the card in the camera. Check that the card's lock switch is not stuck in the locked position.",
+          "Shine a torch into the card slot. If you see bent or pushed-in pins, stop inserting cards, since each attempt can bend them further.",
+        ],
+      },
+      {
+        heading: "Why Camera Screens and Card Slots Fail",
+        content:
+          "The rear LCD sits flat on the back of the body and takes every knock when a camera is dropped or carried loose in a bag. On many compact digicams the screen is also the touch panel, so one crack can kill both the picture and the controls. Card slots fail from wear: a card pushed in at an angle, or pulled out while the camera is writing, bends the thin pins inside. Older compact cameras also have tight ribbon cables that crack with age, which causes a flickering or blank screen with no visible damage.",
+      },
+      {
+        heading: "How Digital Camera Repair Works",
+        content:
+          "We test the camera first to find out whether the fault is the screen, its ribbon cable or the main board, then quote before any work begins. For a screen, we open the body, disconnect the damaged display and fit a compatible LCD assembly for your model. For a card slot, we confirm the fault with known good cards, then straighten the pins, reflow the joints or replace the slot. Every repair ends with live view, playback, menu and card read and write tests before you collect it.",
+      },
+      {
+        heading: "Is It Worth Repairing a Digital Camera?",
+        content:
+          "Usually yes. Compact digicams from the 2000s and 2010s are out of production, and a good used one now often costs more than the repair. A DSLR or mirrorless body is worth far more than RM 150–400, so a screen or slot repair makes sense there too. Your photos are safe either way: they are stored on the memory card, and a screen or slot repair does not touch it. If parts for a very old model are no longer available, we tell you before you pay anything.",
+      },
+      {
+        heading: "How Long Does It Take?",
+        content:
+          "LCD screen replacement takes 2–5 days, depending on how quickly the part for your model arrives. SD card slot repair takes 2–4 days. We confirm the timeline when we quote.",
+      },
+    ],
+    relatedServices: [
+      { label: "Camera LCD Display Replacement", href: "/devices/camera/camera-lcd-display" },
+      { label: "Camera SD Card Slot Repair", href: "/devices/camera/camera-sd-card-slot" },
+      { label: "Camera Repair in KL", href: "/devices/camera" },
     ],
   },
   {
