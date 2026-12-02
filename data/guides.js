@@ -1077,6 +1077,7 @@ export const guides = [
       { label: "Headphone Ear Pad Replacement", href: "/devices/headphone/headphone-ear-pads" },
       { label: "AirPods Battery Replacement Cost", href: "/guides/airpods-battery-replacement-cost-malaysia" },
       { label: "AirPods Repair Cost Guide", href: "/guides/airpods-repair-cost-malaysia" },
+      { label: "Bluetooth Speaker Repair Cost Guide", href: "/guides/bluetooth-speaker-repair-cost-malaysia" },
     ],
   },
   {
@@ -3149,6 +3150,77 @@ export const guides = [
       { label: "Camera LCD Display Replacement", href: "/devices/camera/camera-lcd-display" },
       { label: "Camera SD Card Slot Repair", href: "/devices/camera/camera-sd-card-slot" },
       { label: "Camera Repair in KL", href: "/devices/camera" },
+    ],
+  },
+  {
+    slug: "bluetooth-speaker-repair-cost-malaysia",
+    category: "cost-guide",
+    datePublished: "2026-12-03",
+    dateModified: "2026-12-03",
+    title: "Bluetooth Speaker Repair Cost in Malaysia (2026)",
+    metaTitle: "Bluetooth Speaker Repair Cost Malaysia 2026 | Fix It Jerry KL",
+    metaDescription:
+      "Bluetooth speaker repair in Malaysia: battery replacement RM 100–250, speaker driver RM 120–300. Prices, symptoms and quick checks from Fix It Jerry KL.",
+    intro:
+      "Portable Bluetooth speakers get carried to the beach, dropped off tables and charged every night, so the battery and the drivers wear out first. Both can be replaced, and a repair usually costs far less than a new speaker of the same quality. Here's what Bluetooth speaker repair costs in Malaysia, how to tell which part has failed, and what to try before you bring it in.",
+    sections: [
+      {
+        heading: "Bluetooth Speaker Repair Cost in Malaysia",
+        content: [
+          "Battery replacement (short playtime, only works plugged in, won't charge): RM 100 – RM 250",
+          "Speaker driver replacement (crackling, distortion, blown bass, one side silent): RM 120 – RM 300",
+          "Other faults (charging port, buttons, Bluetooth, water damage, won't power on): quoted after a free diagnosis",
+        ],
+      },
+      {
+        heading: "Which Repair Does Your Speaker Need?",
+        content: [
+          "Playtime has dropped to an hour or less on a full charge: battery replacement.",
+          "Speaker only works while the cable is plugged in: battery replacement.",
+          "Casing is bulging or the seams are splitting: a swollen battery. Stop charging it and bring it in.",
+          "Crackling, buzzing or distorted sound at normal volume: speaker driver replacement.",
+          "Bass rattles or sounds torn on louder tracks: a damaged driver or passive radiator.",
+          "One side or one channel is silent while the other plays: a driver, or its wiring.",
+          "Won't charge with any cable, or the cable has to be held at an angle: the charging port, quoted after testing.",
+        ],
+      },
+      {
+        heading: "Quick Checks Before You Pay for a Repair",
+        content: [
+          "Try a different cable and charger. A worn cable looks a lot like a dead battery or charging port.",
+          "Look inside the charging port with a torch and clear lint or sand with a dry wooden toothpick.",
+          "Reset the speaker with the button combination in the maker's manual, then pair it again.",
+          "Remove the speaker from your phone's Bluetooth list and pair it fresh.",
+          "Play the same track from a second phone. If the distortion goes away, the problem is the source or its EQ setting.",
+          "Turn off any bass boost or loudness setting in the speaker's app and test again at mid volume.",
+        ],
+      },
+      {
+        heading: "Why Bluetooth Speakers Fail",
+        content:
+          "The battery is a lithium cell that loses capacity with every charge cycle, and heat speeds that up. A speaker left in a hot car or charged overnight every day can lose half its playtime in two or three years. Drivers fail from being played at full volume for long periods, from drops that tear the cone or shift the voice coil, and from water or sand getting past worn seals. Splash-proof ratings also fade as the rubber seals age, so a speaker that survived the pool last year may not this year.",
+      },
+      {
+        heading: "How Bluetooth Speaker Repair Works",
+        content:
+          "We test the speaker first: a charge and drain test for the battery, and a channel by channel sound test for the drivers. You get a quote before any work begins. Then we open the enclosure, remove the worn battery or damaged driver, and fit a matched replacement for your model. Where the speaker has a waterproof seal, we refit it carefully, but we tell you up front that a repaired speaker may not keep its original water rating. Every repair ends with a full charge, playtime, pairing and volume test before you collect it.",
+      },
+      {
+        heading: "Is It Worth Repairing a Bluetooth Speaker?",
+        content:
+          "For mid-range and premium speakers, it usually is. A battery or driver replacement costs RM 100–300, while a new speaker of the same class often costs several times that. For very cheap speakers, a repair can cost close to the price of a new one, so we tell you that before you pay anything.",
+      },
+      {
+        heading: "How Long Does It Take?",
+        content:
+          "Battery and speaker driver replacements take 1–3 days, mostly to source the right part for your model. Other faults depend on what the diagnosis finds, and we confirm the timeline when we quote.",
+      },
+    ],
+    relatedServices: [
+      { label: "Speaker Battery Replacement", href: "/devices/speaker/speaker-battery" },
+      { label: "Speaker Driver Replacement", href: "/devices/speaker/speaker-driver" },
+      { label: "Speaker Repair in KL", href: "/devices/speaker" },
+      { label: "Headphone Repair Cost Guide", href: "/guides/headphone-repair-cost-malaysia" },
     ],
   },
   {
