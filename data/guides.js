@@ -369,6 +369,7 @@ export const guides = [
       { label: "Samsung A55 Screen Replacement", href: "/samsung/a55/screen-replacement" },
       { label: "Samsung S23 Screen Replacement", href: "/samsung/s23/screen-replacement" },
       { label: "S23 Ultra Screen Replacement Cost Guide", href: "/guides/samsung-s23-ultra-screen-replacement-cost-malaysia" },
+      { label: "S24 Ultra Screen Replacement Cost Guide", href: "/guides/samsung-s24-screen-replacement-cost-malaysia" },
     ],
   },
   {
@@ -440,6 +441,81 @@ export const guides = [
     relatedServices: [
       { label: "Samsung S23 Ultra Screen Replacement", href: "/samsung/s23-ultra/screen-replacement" },
       { label: "Samsung S23 Screen Replacement", href: "/samsung/s23/screen-replacement" },
+      { label: "Samsung Screen Replacement Cost Guide", href: "/guides/samsung-screen-replacement-cost-malaysia" },
+      { label: "Samsung Battery Replacement Cost Guide", href: "/guides/samsung-battery-replacement-cost-malaysia" },
+      { label: "S24 Ultra Screen Replacement Cost Guide", href: "/guides/samsung-s24-screen-replacement-cost-malaysia" },
+    ],
+  },
+  {
+    slug: "samsung-s24-screen-replacement-cost-malaysia",
+    category: "cost-guide",
+    datePublished: "2026-12-05",
+    dateModified: "2026-12-05",
+    title: "Samsung S24 Ultra Screen Replacement Cost in Malaysia (2026)",
+    metaTitle: "Samsung S24 Ultra Screen Replacement Price Malaysia 2026 | Fix It Jerry KL",
+    metaDescription:
+      "Samsung S24 Ultra screen replacement in Malaysia costs RM 600–1,000. S24 and S24+ cost RM 500–800. What sets the price and how long it takes in KL.",
+    intro:
+      "The Galaxy S24 Ultra's 6.8-inch AMOLED screen is the priciest part to break on the phone, and the S24 and S24+ are not far behind. Here's what a screen replacement costs for each S24 model in Kuala Lumpur, what drives the price, and what to check before you pay for one.",
+    sections: [
+      {
+        heading: "Samsung S24 Series Screen Replacement Cost",
+        content: [
+          "Galaxy S24 Ultra: RM 600 – RM 1,000",
+          "Galaxy S24+: RM 500 – RM 800",
+          "Galaxy S24: RM 500 – RM 800",
+          "The range depends on the part grade you choose and whether the frame is bent. We quote the exact price after a free check.",
+        ],
+      },
+      {
+        heading: "Signs your S24 screen needs replacing",
+        content: [
+          "Cracked glass, even if touch still works. Cracks spread and let dust and moisture into the display.",
+          "Green, pink or white lines across the screen, often after a drop on a corner.",
+          "Black patches or ink-like spots that grow over a few days.",
+          "Touch that misses taps or ghost-touches, or an S Pen that stops working on part of the S24 Ultra screen.",
+          "The under-display fingerprint sensor stopped reading after a drop.",
+          "The screen stays black while the phone still rings or vibrates.",
+        ],
+      },
+      {
+        heading: "Why the S24 Ultra costs more than the S24 and S24+",
+        content: [
+          "It has the biggest panel in the range, a 6.8-inch Dynamic AMOLED 2X with a higher resolution.",
+          "The screen carries an extra digitizer layer for the S Pen, which adds to the part cost.",
+          "The S24 Ultra uses a flat screen with an anti-reflective coating, and genuine panels with that coating cost more.",
+          "The S24 (6.2-inch) and S24+ (6.7-inch) have no S Pen layer, so their screens cost less.",
+        ],
+      },
+      {
+        heading: "Can you replace just the glass?",
+        content:
+          "On the S24 series the glass, AMOLED panel and touch layer are bonded into one piece. A glass-only repair separates them and glues new glass on with LOCA and UV light. It costs less up front, but it often leaves dead touch zones, bubbles, or a fingerprint sensor and S Pen that stop working properly. We replace the full display assembly.",
+      },
+      {
+        heading: "How the repair works",
+        content: [
+          "We check the phone first: touch, S Pen, cameras, charging and the frame. A bent frame changes the quote, so we tell you before we start.",
+          "We heat and lift the back glass, open the phone from the rear, and disconnect the battery.",
+          "The old screen comes off the front, the new display goes in, and we fit fresh adhesive so the phone seals properly again.",
+          "We re-enrol your fingerprint, then test touch, S Pen, brightness, 120Hz refresh and the front camera before handover.",
+        ],
+      },
+      {
+        heading: "Is it worth repairing an S24?",
+        content:
+          "Yes, in most cases. The S24 series is still a current flagship and Samsung has promised it seven years of software updates. A RM 500–1,000 screen costs far less than a new phone. If the battery also drains fast, ask us to replace it in the same visit (RM 220–320 for the S24 series), since the phone is already open.",
+      },
+      {
+        heading: "How long does it take?",
+        content:
+          "1-2 hours once the part is in. WhatsApp us your exact model and the part grade you want, and we'll confirm the screen is ready before you come in. Walk-ins are fine.",
+      },
+    ],
+    relatedServices: [
+      { label: "Samsung S24 Ultra Screen Replacement", href: "/samsung/s24-ultra/screen-replacement" },
+      { label: "Samsung S24 Screen Replacement", href: "/samsung/s24/screen-replacement" },
+      { label: "Samsung S24+ Screen Replacement", href: "/samsung/s24-plus/screen-replacement" },
       { label: "Samsung Screen Replacement Cost Guide", href: "/guides/samsung-screen-replacement-cost-malaysia" },
       { label: "Samsung Battery Replacement Cost Guide", href: "/guides/samsung-battery-replacement-cost-malaysia" },
     ],
