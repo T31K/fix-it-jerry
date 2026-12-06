@@ -1525,6 +1525,7 @@ export const guides = [
       { label: "iPhone 14 Screen Replacement", href: "/iphone/14/screen-replacement" },
       { label: "iPhone 13 Screen Replacement", href: "/iphone/13/screen-replacement" },
       { label: "iPhone 11 Screen Replacement Cost Guide", href: "/guides/iphone-11-screen-replacement-cost-malaysia" },
+      { label: "iPhone 13 Screen Replacement Cost Guide", href: "/guides/iphone-13-screen-replacement-cost-malaysia" },
       { label: "All iPhone Repairs", href: "/iphone" },
     ],
   },
@@ -1595,6 +1596,82 @@ export const guides = [
     ],
     relatedServices: [
       { label: "iPhone 11 Screen Replacement", href: "/iphone/11/screen-replacement" },
+      { label: "iPhone Screen Replacement Cost Guide", href: "/guides/iphone-screen-replacement-cost-malaysia" },
+      { label: "iPhone Battery Replacement Cost Guide", href: "/guides/iphone-battery-replacement-cost-malaysia" },
+      { label: "iPhone 13 Screen Replacement Cost Guide", href: "/guides/iphone-13-screen-replacement-cost-malaysia" },
+      { label: "All iPhone Repairs", href: "/iphone" },
+    ],
+  },
+  {
+    slug: "iphone-13-screen-replacement-cost-malaysia",
+    category: "cost-guide",
+    datePublished: "2026-12-07",
+    dateModified: "2026-12-07",
+    title: "iPhone 13 Screen Replacement Cost in Malaysia (2026)",
+    metaTitle: "iPhone 13 Screen Replacement Price Malaysia 2026 | Fix It Jerry KL",
+    metaDescription:
+      "iPhone 13, 13 mini, 13 Pro and 13 Pro Max screen replacement in Malaysia costs RM 300–550. Part grades, ProMotion, signs and repair time in KL.",
+    intro:
+      "The iPhone 13 series is the phone we open most often for a cracked screen right now. Every model in the line uses an OLED panel, and the Pro models add a 120Hz ProMotion display, so the part you pick matters more than it did on older iPhones. Here's what an iPhone 13, 13 mini, 13 Pro or 13 Pro Max screen replacement costs in Malaysia and what to check before you pay.",
+    sections: [
+      {
+        heading: "iPhone 13 Series Screen Replacement Cost",
+        content: [
+          "iPhone 13 / 13 mini / 13 Pro / 13 Pro Max: RM 300 – RM 550",
+          "The iPhone 13 and 13 mini sit toward the lower end of the range.",
+          "The 13 Pro and 13 Pro Max sit toward the upper end, because their ProMotion OLED panels cost more, especially in soft OLED or original grade.",
+          "We quote the exact price after a free check, before any work starts.",
+        ],
+      },
+      {
+        heading: "Signs your iPhone 13 screen needs replacing",
+        content: [
+          "Cracked glass, even if touch still works. Cracks spread and let dust and moisture in.",
+          "Green or white lines across the display after a drop.",
+          "Black spots or a purple patch that keeps growing. That is the OLED layer leaking.",
+          "Touch that misses taps or types on its own (ghost touch).",
+          "The screen stays black while the phone still rings or vibrates.",
+        ],
+      },
+      {
+        heading: "Which part grade to pick",
+        content: [
+          "Aftermarket LCD: the cheapest option. On an OLED iPhone, blacks look grey, the panel sits a little thicker and battery life drops slightly. Fine as a stopgap or before you sell the phone.",
+          "Hard OLED: a real OLED panel with good colours. A sensible middle choice for the iPhone 13 and 13 mini.",
+          "Soft OLED: the closest to the factory screen in colour, brightness and feel. The one we usually recommend for the 13 Pro and 13 Pro Max.",
+          "Original-grade: costs the most and looks and feels stock.",
+          "On the 13 Pro and Pro Max, ask for a panel that supports 120Hz. Some cheaper parts run at 60Hz only, and scrolling feels noticeably less smooth.",
+          "We show you the options side by side before you decide.",
+        ],
+      },
+      {
+        heading: "Will True Tone and Face ID still work?",
+        content:
+          "Face ID is not affected by a screen replacement done properly, because the Face ID sensors stay in the phone. We transfer the original screen data where possible so True Tone keeps working. iOS will show a 'genuine display' notice in Settings after any third-party screen change. It does not change how the phone works.",
+      },
+      {
+        heading: "How the repair works",
+        content: [
+          "We check the phone first: Face ID, cameras, speakers, charging and the frame. A bent frame changes the quote, so we tell you before we start.",
+          "We open the phone from the front, disconnect the battery and move the earpiece and sensor parts to the new screen.",
+          "The new screen goes in with fresh adhesive so the phone seals properly again.",
+          "We test touch, brightness, True Tone, refresh rate on Pro models, Face ID and the front camera before handover.",
+        ],
+      },
+      {
+        heading: "Is it worth fixing an iPhone 13?",
+        content:
+          "Yes, for most people. The iPhone 13 still gets iOS updates and a RM 300–550 screen costs far less than a newer iPhone. Check the battery health in Settings first: if it is below about 80%, ask us to replace the battery in the same visit (RM 220–320 for the iPhone 13 series), since the phone is already open.",
+      },
+      {
+        heading: "How long does it take?",
+        content:
+          "30 to 45 minutes for most iPhone 13 screens. WhatsApp us your exact model and the part grade you want, and we'll confirm the screen is in stock before you come in. Walk-ins are fine.",
+      },
+    ],
+    relatedServices: [
+      { label: "iPhone 13 Screen Replacement", href: "/iphone/13/screen-replacement" },
+      { label: "iPhone 13 Pro Max Screen Replacement", href: "/iphone/13-pro-max/screen-replacement" },
       { label: "iPhone Screen Replacement Cost Guide", href: "/guides/iphone-screen-replacement-cost-malaysia" },
       { label: "iPhone Battery Replacement Cost Guide", href: "/guides/iphone-battery-replacement-cost-malaysia" },
       { label: "All iPhone Repairs", href: "/iphone" },
