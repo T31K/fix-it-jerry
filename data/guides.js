@@ -370,6 +370,7 @@ export const guides = [
       { label: "Samsung S23 Screen Replacement", href: "/samsung/s23/screen-replacement" },
       { label: "S23 Ultra Screen Replacement Cost Guide", href: "/guides/samsung-s23-ultra-screen-replacement-cost-malaysia" },
       { label: "S24 Ultra Screen Replacement Cost Guide", href: "/guides/samsung-s24-screen-replacement-cost-malaysia" },
+      { label: "S22 Ultra Screen Replacement Cost Guide", href: "/guides/samsung-s22-ultra-screen-replacement-cost-malaysia" },
     ],
   },
   {
@@ -444,6 +445,7 @@ export const guides = [
       { label: "Samsung Screen Replacement Cost Guide", href: "/guides/samsung-screen-replacement-cost-malaysia" },
       { label: "Samsung Battery Replacement Cost Guide", href: "/guides/samsung-battery-replacement-cost-malaysia" },
       { label: "S24 Ultra Screen Replacement Cost Guide", href: "/guides/samsung-s24-screen-replacement-cost-malaysia" },
+      { label: "S22 Ultra Screen Replacement Cost Guide", href: "/guides/samsung-s22-ultra-screen-replacement-cost-malaysia" },
     ],
   },
   {
@@ -518,6 +520,80 @@ export const guides = [
       { label: "Samsung S24+ Screen Replacement", href: "/samsung/s24-plus/screen-replacement" },
       { label: "Samsung Screen Replacement Cost Guide", href: "/guides/samsung-screen-replacement-cost-malaysia" },
       { label: "Samsung Battery Replacement Cost Guide", href: "/guides/samsung-battery-replacement-cost-malaysia" },
+    ],
+  },
+  {
+    slug: "samsung-s22-ultra-screen-replacement-cost-malaysia",
+    category: "cost-guide",
+    datePublished: "2026-12-08",
+    dateModified: "2026-12-08",
+    title: "Samsung S22 Ultra Screen Replacement Cost in Malaysia (2026)",
+    metaTitle: "Samsung S22 Ultra Screen Replacement Price Malaysia 2026 | Fix It Jerry KL",
+    metaDescription:
+      "Samsung S22 Ultra screen replacement in Malaysia costs RM 600–1,000. S22 and S22+ cost RM 400–700. What sets the price and how long it takes in KL.",
+    intro:
+      "The Galaxy S22 Ultra was the first S series phone with a built-in S Pen, and its curved 6.8-inch AMOLED screen is the most expensive part on it. Here's what an S22 Ultra screen replacement costs in Kuala Lumpur, how the S22 and S22+ compare, and how to decide if the repair makes sense on a phone from 2022.",
+    sections: [
+      {
+        heading: "Samsung S22 Series Screen Replacement Cost",
+        content: [
+          "Galaxy S22 Ultra: RM 600 – RM 1,000",
+          "Galaxy S22+: RM 400 – RM 700",
+          "Galaxy S22: RM 400 – RM 700",
+          "The range depends on the part grade you choose and whether the frame is bent. We quote the exact price after a free check.",
+        ],
+      },
+      {
+        heading: "Signs your S22 Ultra screen needs replacing",
+        content: [
+          "Cracked glass, even if touch still works. Cracks on the curved edges spread fast and let dust and moisture into the display.",
+          "A green, pink or white vertical line that stays on every screen, including the lock screen.",
+          "Black patches or ink-like spots that grow over a few days.",
+          "Touch that misses taps or ghost-touches, or an S Pen that stops writing on part of the screen.",
+          "The under-display fingerprint sensor stopped reading after a drop.",
+          "The screen stays black while the phone still rings or vibrates.",
+        ],
+      },
+      {
+        heading: "Why the S22 Ultra costs more than the S22 and S22+",
+        content: [
+          "It has the biggest panel in the range, a 6.8-inch Dynamic AMOLED 2X with a higher resolution.",
+          "The screen carries an extra digitizer layer for the S Pen, which adds to the part cost.",
+          "The glass curves at both edges, so the panel is more delicate to remove and to fit.",
+          "The S22 (6.1-inch) and S22+ (6.6-inch) use flat panels with no S Pen layer, so their screens cost less.",
+        ],
+      },
+      {
+        heading: "Can you replace just the glass?",
+        content:
+          "On the S22 series the glass, AMOLED panel and touch layer are bonded into one piece. A glass-only repair separates them and glues new glass on with LOCA and UV light. It costs less up front, and on the curved S22 Ultra it often leaves dead touch zones, bubbles along the edges, or an S Pen and fingerprint sensor that stop working properly. We replace the full display assembly.",
+      },
+      {
+        heading: "How the repair works",
+        content: [
+          "We check the phone first: touch, S Pen, cameras, charging and the frame. A bent frame changes the quote, so we tell you before we start.",
+          "We heat and lift the back glass, open the phone from the rear, and disconnect the battery.",
+          "The old screen comes off the front, the new display goes in, and we fit fresh adhesive so the phone seals properly again.",
+          "We re-enrol your fingerprint, then test touch, S Pen, brightness, 120Hz refresh and the front camera before handover.",
+        ],
+      },
+      {
+        heading: "Is it worth repairing an S22 Ultra?",
+        content:
+          "It depends on the rest of the phone. The S22 series launched in 2022 with five years of security updates, so it is near the end of Samsung's support. If yours still runs well and the battery holds up, a new screen keeps a capable phone with a strong camera in use for far less than a new flagship. The S22 and S22+ are the easier call at RM 400–700. For an S22 Ultra at RM 600–1,000, tell us about any other faults first and we'll give you one honest total. If the battery drains fast, we can replace it in the same visit (RM 180–280 for the S22 series), since the phone is already open.",
+      },
+      {
+        heading: "How long does it take?",
+        content:
+          "1-2 hours once the part is in. WhatsApp us your exact model and the part grade you want, and we'll confirm the screen is ready before you come in. Walk-ins are fine.",
+      },
+    ],
+    relatedServices: [
+      { label: "Samsung S22 Ultra Screen Replacement", href: "/samsung/s22-ultra/screen-replacement" },
+      { label: "Samsung S22 Screen Replacement", href: "/samsung/s22/screen-replacement" },
+      { label: "Samsung S22+ Screen Replacement", href: "/samsung/s22-plus/screen-replacement" },
+      { label: "Samsung Screen Replacement Cost Guide", href: "/guides/samsung-screen-replacement-cost-malaysia" },
+      { label: "S23 Ultra Screen Replacement Cost Guide", href: "/guides/samsung-s23-ultra-screen-replacement-cost-malaysia" },
     ],
   },
   {
