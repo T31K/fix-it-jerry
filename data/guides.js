@@ -1603,6 +1603,7 @@ export const guides = [
       { label: "iPhone 11 Screen Replacement Cost Guide", href: "/guides/iphone-11-screen-replacement-cost-malaysia" },
       { label: "iPhone 13 Screen Replacement Cost Guide", href: "/guides/iphone-13-screen-replacement-cost-malaysia" },
       { label: "iPhone 15 Screen Replacement Cost Guide", href: "/guides/iphone-15-screen-replacement-cost-malaysia" },
+      { label: "iPhone 14 Screen Replacement Cost Guide", href: "/guides/iphone-14-screen-replacement-cost-malaysia" },
       { label: "All iPhone Repairs", href: "/iphone" },
     ],
   },
@@ -1752,6 +1753,7 @@ export const guides = [
       { label: "iPhone 15 Screen Replacement Cost Guide", href: "/guides/iphone-15-screen-replacement-cost-malaysia" },
       { label: "iPhone Screen Replacement Cost Guide", href: "/guides/iphone-screen-replacement-cost-malaysia" },
       { label: "iPhone Battery Replacement Cost Guide", href: "/guides/iphone-battery-replacement-cost-malaysia" },
+      { label: "iPhone 14 Screen Replacement Cost Guide", href: "/guides/iphone-14-screen-replacement-cost-malaysia" },
       { label: "All iPhone Repairs", href: "/iphone" },
     ],
   },
@@ -1827,6 +1829,83 @@ export const guides = [
       { label: "iPhone 15 Pro Max Screen Replacement", href: "/iphone/15-pro-max/screen-replacement" },
       { label: "iPhone Screen Replacement Cost Guide", href: "/guides/iphone-screen-replacement-cost-malaysia" },
       { label: "iPhone Back Glass Replacement Cost Guide", href: "/guides/iphone-back-glass-replacement-cost-malaysia" },
+      { label: "iPhone Battery Replacement Cost Guide", href: "/guides/iphone-battery-replacement-cost-malaysia" },
+      { label: "iPhone 14 Screen Replacement Cost Guide", href: "/guides/iphone-14-screen-replacement-cost-malaysia" },
+      { label: "All iPhone Repairs", href: "/iphone" },
+    ],
+  },
+  {
+    slug: "iphone-14-screen-replacement-cost-malaysia",
+    category: "cost-guide",
+    datePublished: "2026-12-10",
+    dateModified: "2026-12-10",
+    title: "iPhone 14 Screen Replacement Cost in Malaysia (2026)",
+    metaTitle: "iPhone 14 Screen Replacement Price Malaysia 2026 | Fix It Jerry KL",
+    metaDescription:
+      "iPhone 14, 14 Plus, 14 Pro and 14 Pro Max screen replacement in Malaysia costs RM 350–650. Part grades, green line fixes and repair time in KL.",
+    intro:
+      "Every iPhone 14 model has an OLED screen, and the 14 Pro and 14 Pro Max add the Dynamic Island and a 120Hz ProMotion panel. The part grade you pick changes both the price and how the phone looks afterwards. Here's what an iPhone 14, 14 Plus, 14 Pro or 14 Pro Max screen replacement costs in Malaysia and what to check before you pay.",
+    sections: [
+      {
+        heading: "iPhone 14 Series Screen Replacement Cost",
+        content: [
+          "iPhone 14 / 14 Plus / 14 Pro / 14 Pro Max: RM 350 – RM 650",
+          "The iPhone 14 and 14 Plus sit toward the lower end of the range.",
+          "The 14 Pro and 14 Pro Max sit toward the upper end, because their ProMotion OLED panels cost more, especially in soft OLED or original grade.",
+          "We quote the exact price after a free check, before any work starts.",
+        ],
+      },
+      {
+        heading: "Signs your iPhone 14 screen needs replacing",
+        content: [
+          "Cracked glass, even if touch still works. Cracks spread and let dust and moisture in.",
+          "Green, pink or white lines across the display after a drop. Green lines on a 14 Pro Max usually mean the OLED panel itself is damaged.",
+          "Black spots or a purple patch that keeps growing.",
+          "Touch that misses taps or types on its own (ghost touch).",
+          "The screen stays black while the phone still rings or vibrates.",
+        ],
+      },
+      {
+        heading: "Which part grade to pick",
+        content: [
+          "Aftermarket LCD: the cheapest option. On an OLED iPhone, blacks look grey, the panel sits a little thicker and battery life drops slightly. Fine as a stopgap.",
+          "Hard OLED: a real OLED panel with good colours. A sensible middle choice for the iPhone 14 and 14 Plus.",
+          "Soft OLED: the closest to the factory screen in colour, brightness and feel. The one we usually recommend for the 14 Pro and 14 Pro Max.",
+          "Original-grade: costs the most and looks and feels stock. If you search for an original display price for the 14 Pro Max, this is the grade you are pricing.",
+          "On the 14 Pro and Pro Max, ask for a panel that supports 120Hz. Some cheaper parts run at 60Hz only, and scrolling feels noticeably less smooth.",
+          "We show you the options side by side before you decide.",
+        ],
+      },
+      {
+        heading: "Will Face ID and True Tone still work?",
+        content:
+          "Face ID is not affected by a screen replacement done properly, because the Face ID sensors stay in the phone. We transfer the original screen data where possible so True Tone keeps working. iOS may show a display notice in Settings after a third-party screen change. It does not change how you use the phone.",
+      },
+      {
+        heading: "How the repair works",
+        content: [
+          "We check the phone first: Face ID, cameras, speakers, charging and the frame. A bent frame changes the quote, so we tell you before we start.",
+          "We open the phone, disconnect the battery and move the earpiece and sensor parts to the new screen.",
+          "The new screen goes in with fresh adhesive so the phone seals properly again.",
+          "We test touch, brightness, True Tone, refresh rate on Pro models, Face ID and the front camera before handover.",
+        ],
+      },
+      {
+        heading: "Should you use AppleCare+ or a repair shop?",
+        content:
+          "If your iPhone 14 is still covered by AppleCare+, use it. Without cover, a RM 350–650 screen here is the cheaper route and you get the phone back the same day. Check the battery health in Settings too: if it is below about 80%, ask us to replace the battery in the same visit (RM 250–380 for the iPhone 14 series), since the phone is already open.",
+      },
+      {
+        heading: "How long does it take?",
+        content:
+          "30 to 45 minutes for most iPhone 14 screens. WhatsApp us your exact model and the part grade you want, and we'll confirm the screen is in stock before you come in. Walk-ins are fine.",
+      },
+    ],
+    relatedServices: [
+      { label: "iPhone 14 Screen Replacement", href: "/iphone/14/screen-replacement" },
+      { label: "iPhone 14 Pro Max Screen Replacement", href: "/iphone/14-pro-max/screen-replacement" },
+      { label: "iPhone Screen Replacement Cost Guide", href: "/guides/iphone-screen-replacement-cost-malaysia" },
+      { label: "iPhone 15 Screen Replacement Cost Guide", href: "/guides/iphone-15-screen-replacement-cost-malaysia" },
       { label: "iPhone Battery Replacement Cost Guide", href: "/guides/iphone-battery-replacement-cost-malaysia" },
       { label: "All iPhone Repairs", href: "/iphone" },
     ],
