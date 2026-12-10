@@ -371,6 +371,7 @@ export const guides = [
       { label: "S23 Ultra Screen Replacement Cost Guide", href: "/guides/samsung-s23-ultra-screen-replacement-cost-malaysia" },
       { label: "S24 Ultra Screen Replacement Cost Guide", href: "/guides/samsung-s24-screen-replacement-cost-malaysia" },
       { label: "S22 Ultra Screen Replacement Cost Guide", href: "/guides/samsung-s22-ultra-screen-replacement-cost-malaysia" },
+      { label: "S21 Ultra Screen Replacement Cost Guide", href: "/guides/samsung-s21-screen-replacement-cost-malaysia" },
     ],
   },
   {
@@ -594,6 +595,80 @@ export const guides = [
       { label: "Samsung S22+ Screen Replacement", href: "/samsung/s22-plus/screen-replacement" },
       { label: "Samsung Screen Replacement Cost Guide", href: "/guides/samsung-screen-replacement-cost-malaysia" },
       { label: "S23 Ultra Screen Replacement Cost Guide", href: "/guides/samsung-s23-ultra-screen-replacement-cost-malaysia" },
+      { label: "S21 Ultra Screen Replacement Cost Guide", href: "/guides/samsung-s21-screen-replacement-cost-malaysia" },
+    ],
+  },
+  {
+    slug: "samsung-s21-screen-replacement-cost-malaysia",
+    category: "cost-guide",
+    datePublished: "2026-12-11",
+    dateModified: "2026-12-11",
+    title: "Samsung S21 Ultra Screen Replacement Cost in Malaysia (2026)",
+    metaTitle: "Samsung S21 Ultra Screen Replacement Price Malaysia 2026 | Fix It Jerry KL",
+    metaDescription:
+      "Samsung S21 Ultra screen replacement in Malaysia costs RM 600–1,000. S21 and S21+ cost RM 400–700. What sets the price and how long it takes in KL.",
+    intro:
+      "The Galaxy S21 Ultra launched in 2021 with a 6.8-inch curved AMOLED screen and S Pen support, and a cracked one is the most common repair we see on it. Here's what an S21 Ultra screen replacement costs in Kuala Lumpur, how the S21 and S21+ compare, and whether the repair still makes sense on a phone this age.",
+    sections: [
+      {
+        heading: "Samsung S21 Series Screen Replacement Cost",
+        content: [
+          "Galaxy S21 Ultra: RM 600 – RM 1,000",
+          "Galaxy S21+: RM 400 – RM 700",
+          "Galaxy S21: RM 400 – RM 700",
+          "The range depends on the part grade you choose and whether the frame is bent. We quote the exact price after a free check.",
+        ],
+      },
+      {
+        heading: "Signs your S21 Ultra screen needs replacing",
+        content: [
+          "Cracked glass, even if touch still works. Cracks on the curved edges spread fast and let dust and moisture into the display.",
+          "A green or pink vertical line that stays on every screen, including the lock screen. This is common on the S21 series after a knock or after years of heat.",
+          "Black patches or ink-like spots that grow over a few days.",
+          "Touch that misses taps or ghost-touches.",
+          "The under-display fingerprint sensor stopped reading after a drop.",
+          "The screen stays black while the phone still rings or vibrates.",
+        ],
+      },
+      {
+        heading: "Why the S21 Ultra costs more than the S21 and S21+",
+        content: [
+          "It has the biggest panel in the range, a 6.8-inch Dynamic AMOLED 2X with a higher resolution and a 10-120Hz adaptive refresh rate.",
+          "The glass curves at both edges, so the panel is more delicate to remove and to fit.",
+          "The S21 (6.2-inch) and S21+ (6.7-inch) use smaller, flat panels, so their screens cost less.",
+        ],
+      },
+      {
+        heading: "Can you replace just the glass?",
+        content:
+          "On the S21 series the glass, AMOLED panel and touch layer are bonded into one piece. A glass-only repair separates them and glues new glass on with LOCA and UV light. It costs less up front, and on the curved S21 Ultra it often leaves dead touch zones, bubbles along the edges, or a fingerprint sensor that stops working properly. We replace the full display assembly.",
+      },
+      {
+        heading: "How the repair works",
+        content: [
+          "We check the phone first: touch, cameras, charging and the frame. A bent frame changes the quote, so we tell you before we start.",
+          "We heat and lift the back glass, open the phone from the rear, and disconnect the battery.",
+          "The old screen comes off the front, the new display goes in, and we fit fresh adhesive so the phone seals properly again.",
+          "We re-enrol your fingerprint, then test touch, brightness, 120Hz refresh and the front camera before handover.",
+        ],
+      },
+      {
+        heading: "Is it worth repairing an S21 Ultra?",
+        content:
+          "It depends on the rest of the phone. The S21 series launched in 2021 with four years of security updates, so it is at the end of Samsung's support. If yours still runs well and the battery holds up, a new screen keeps a capable phone with a strong camera in use for far less than a new flagship. The S21 and S21+ are the easier call at RM 400–700. For an S21 Ultra at RM 600–1,000, tell us about any other faults first and we'll give you one honest total. If the battery drains fast, we can replace it in the same visit (RM 180–280 for the S21 series), since the phone is already open.",
+      },
+      {
+        heading: "How long does it take?",
+        content:
+          "1-2 hours once the part is in. WhatsApp us your exact model and the part grade you want, and we'll confirm the screen is ready before you come in. Walk-ins are fine.",
+      },
+    ],
+    relatedServices: [
+      { label: "Samsung S21 Ultra Screen Replacement", href: "/samsung/s21-ultra/screen-replacement" },
+      { label: "Samsung S21 Screen Replacement", href: "/samsung/s21/screen-replacement" },
+      { label: "Samsung S21+ Screen Replacement", href: "/samsung/s21-plus/screen-replacement" },
+      { label: "Samsung Screen Replacement Cost Guide", href: "/guides/samsung-screen-replacement-cost-malaysia" },
+      { label: "S22 Ultra Screen Replacement Cost Guide", href: "/guides/samsung-s22-ultra-screen-replacement-cost-malaysia" },
     ],
   },
   {
