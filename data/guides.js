@@ -1676,6 +1676,7 @@ export const guides = [
       { label: "iPhone 14 Screen Replacement", href: "/iphone/14/screen-replacement" },
       { label: "iPhone 13 Screen Replacement", href: "/iphone/13/screen-replacement" },
       { label: "iPhone 11 Screen Replacement Cost Guide", href: "/guides/iphone-11-screen-replacement-cost-malaysia" },
+      { label: "iPhone 12 Screen Replacement Cost Guide", href: "/guides/iphone-12-screen-replacement-cost-malaysia" },
       { label: "iPhone 13 Screen Replacement Cost Guide", href: "/guides/iphone-13-screen-replacement-cost-malaysia" },
       { label: "iPhone 15 Screen Replacement Cost Guide", href: "/guides/iphone-15-screen-replacement-cost-malaysia" },
       { label: "iPhone 14 Screen Replacement Cost Guide", href: "/guides/iphone-14-screen-replacement-cost-malaysia" },
@@ -1751,6 +1752,84 @@ export const guides = [
       { label: "iPhone 11 Screen Replacement", href: "/iphone/11/screen-replacement" },
       { label: "iPhone Screen Replacement Cost Guide", href: "/guides/iphone-screen-replacement-cost-malaysia" },
       { label: "iPhone Battery Replacement Cost Guide", href: "/guides/iphone-battery-replacement-cost-malaysia" },
+      { label: "iPhone 13 Screen Replacement Cost Guide", href: "/guides/iphone-13-screen-replacement-cost-malaysia" },
+      { label: "iPhone 12 Screen Replacement Cost Guide", href: "/guides/iphone-12-screen-replacement-cost-malaysia" },
+      { label: "All iPhone Repairs", href: "/iphone" },
+    ],
+  },
+  {
+    slug: "iphone-12-screen-replacement-cost-malaysia",
+    category: "cost-guide",
+    datePublished: "2026-12-13",
+    dateModified: "2026-12-13",
+    title: "iPhone 12 Screen Replacement Cost in Malaysia (2026)",
+    metaTitle: "iPhone 12 Screen Replacement Price Malaysia 2026 | Fix It Jerry KL",
+    metaDescription:
+      "iPhone 12, 12 mini, 12 Pro and 12 Pro Max screen replacement in Malaysia costs RM 280–480. Part grades, signs and repair time in KL.",
+    intro:
+      "The iPhone 12 was the first iPhone line where every model got an OLED screen, and many of them are still in daily use around KL. A cracked or dead screen is the most common reason they come in. Here's what an iPhone 12, 12 mini, 12 Pro or 12 Pro Max screen replacement costs in Malaysia, which part grade makes sense, and what to check before you pay.",
+    sections: [
+      {
+        heading: "iPhone 12 Series Screen Replacement Cost",
+        content: [
+          "iPhone 12 / 12 mini / 12 Pro / 12 Pro Max: RM 280 – RM 480",
+          "The iPhone 12 and 12 mini sit toward the lower end of the range.",
+          "The 12 Pro Max has the largest panel, so it sits toward the upper end, especially in soft OLED or original grade.",
+          "The iPhone 12 and 12 Pro share the same 6.1-inch screen, so they cost about the same.",
+          "We quote the exact price after a free check, before any work starts.",
+        ],
+      },
+      {
+        heading: "Signs your iPhone 12 screen needs replacing",
+        content: [
+          "Cracked glass, even if touch still works. Cracks spread and let dust and moisture in.",
+          "Green or white lines across the display after a drop.",
+          "Black spots or a purple patch that keeps growing. That is the OLED layer leaking.",
+          "Touch that misses taps or types on its own (ghost touch).",
+          "The screen stays black while the phone still rings or vibrates.",
+        ],
+      },
+      {
+        heading: "Which part grade to pick",
+        content: [
+          "Aftermarket LCD: the cheapest option. On an OLED iPhone, blacks look grey, the panel sits a little thicker and battery life drops slightly. Fine as a stopgap or before you sell the phone.",
+          "Hard OLED: a real OLED panel with good colours. A sensible middle choice for most iPhone 12 owners.",
+          "Soft OLED: the closest to the factory screen in colour, brightness and feel. Worth it if you plan to keep the phone for another year or two.",
+          "Original-grade: costs the most and looks and feels stock.",
+          "We show you the options side by side before you decide.",
+        ],
+      },
+      {
+        heading: "Will True Tone and Face ID still work?",
+        content:
+          "Face ID is not affected by a screen replacement done properly, because the Face ID sensors stay in the phone. We transfer the original screen data where possible so True Tone keeps working. iOS will show a 'genuine display' notice in Settings after any third-party screen change. It does not change how the phone works.",
+      },
+      {
+        heading: "How the repair works",
+        content: [
+          "We check the phone first: Face ID, cameras, speakers, charging and the frame. A bent frame changes the quote, so we tell you before we start.",
+          "We open the phone from the front, disconnect the battery and move the earpiece and sensor parts to the new screen.",
+          "The new screen goes in with fresh adhesive so the phone seals properly again.",
+          "We test touch, brightness, True Tone, Face ID and the front camera before handover.",
+        ],
+      },
+      {
+        heading: "Is it worth fixing an iPhone 12?",
+        content:
+          "Usually yes, if the rest of the phone works well. A RM 280–480 screen costs far less than a newer iPhone. iPhone 12 batteries are often worn by now, so check the battery health in Settings first: if it is below about 80%, ask us to replace the battery in the same visit (RM 200–300 for the iPhone 12 series), since the phone is already open.",
+      },
+      {
+        heading: "How long does it take?",
+        content:
+          "30 to 45 minutes for most iPhone 12 screens. WhatsApp us your exact model and the part grade you want, and we'll confirm the screen is in stock before you come in. Walk-ins are fine.",
+      },
+    ],
+    relatedServices: [
+      { label: "iPhone 12 Screen Replacement", href: "/iphone/12/screen-replacement" },
+      { label: "iPhone 12 Pro Max Screen Replacement", href: "/iphone/12-pro-max/screen-replacement" },
+      { label: "iPhone Screen Replacement Cost Guide", href: "/guides/iphone-screen-replacement-cost-malaysia" },
+      { label: "iPhone Battery Replacement Cost Guide", href: "/guides/iphone-battery-replacement-cost-malaysia" },
+      { label: "iPhone 11 Screen Replacement Cost Guide", href: "/guides/iphone-11-screen-replacement-cost-malaysia" },
       { label: "iPhone 13 Screen Replacement Cost Guide", href: "/guides/iphone-13-screen-replacement-cost-malaysia" },
       { label: "All iPhone Repairs", href: "/iphone" },
     ],
@@ -1829,6 +1908,7 @@ export const guides = [
       { label: "iPhone Screen Replacement Cost Guide", href: "/guides/iphone-screen-replacement-cost-malaysia" },
       { label: "iPhone Battery Replacement Cost Guide", href: "/guides/iphone-battery-replacement-cost-malaysia" },
       { label: "iPhone 14 Screen Replacement Cost Guide", href: "/guides/iphone-14-screen-replacement-cost-malaysia" },
+      { label: "iPhone 12 Screen Replacement Cost Guide", href: "/guides/iphone-12-screen-replacement-cost-malaysia" },
       { label: "All iPhone Repairs", href: "/iphone" },
     ],
   },
