@@ -1680,6 +1680,7 @@ export const guides = [
       { label: "iPhone 13 Screen Replacement Cost Guide", href: "/guides/iphone-13-screen-replacement-cost-malaysia" },
       { label: "iPhone 15 Screen Replacement Cost Guide", href: "/guides/iphone-15-screen-replacement-cost-malaysia" },
       { label: "iPhone 14 Screen Replacement Cost Guide", href: "/guides/iphone-14-screen-replacement-cost-malaysia" },
+      { label: "iPhone 16 Screen Replacement Cost Guide", href: "/guides/iphone-16-screen-replacement-cost-malaysia" },
       { label: "All iPhone Repairs", href: "/iphone" },
     ],
   },
@@ -1986,6 +1987,7 @@ export const guides = [
       { label: "iPhone Back Glass Replacement Cost Guide", href: "/guides/iphone-back-glass-replacement-cost-malaysia" },
       { label: "iPhone Battery Replacement Cost Guide", href: "/guides/iphone-battery-replacement-cost-malaysia" },
       { label: "iPhone 14 Screen Replacement Cost Guide", href: "/guides/iphone-14-screen-replacement-cost-malaysia" },
+      { label: "iPhone 16 Screen Replacement Cost Guide", href: "/guides/iphone-16-screen-replacement-cost-malaysia" },
       { label: "All iPhone Repairs", href: "/iphone" },
     ],
   },
@@ -2061,6 +2063,93 @@ export const guides = [
       { label: "iPhone 14 Pro Max Screen Replacement", href: "/iphone/14-pro-max/screen-replacement" },
       { label: "iPhone Screen Replacement Cost Guide", href: "/guides/iphone-screen-replacement-cost-malaysia" },
       { label: "iPhone 15 Screen Replacement Cost Guide", href: "/guides/iphone-15-screen-replacement-cost-malaysia" },
+      { label: "iPhone 16 Screen Replacement Cost Guide", href: "/guides/iphone-16-screen-replacement-cost-malaysia" },
+      { label: "iPhone Battery Replacement Cost Guide", href: "/guides/iphone-battery-replacement-cost-malaysia" },
+      { label: "All iPhone Repairs", href: "/iphone" },
+    ],
+  },
+  {
+    slug: "iphone-16-screen-replacement-cost-malaysia",
+    category: "cost-guide",
+    datePublished: "2026-12-14",
+    dateModified: "2026-12-14",
+    title: "iPhone 16 Screen Replacement Cost in Malaysia (2026)",
+    metaTitle: "iPhone 16 Screen Replacement Price Malaysia 2026 | Fix It Jerry KL",
+    metaDescription:
+      "iPhone 16, 16 Plus, 16 Pro and 16 Pro Max screen replacement in Malaysia costs RM 550–950. Part grades, 120Hz on Pro models and repair time in KL.",
+    intro:
+      "The iPhone 16 series has the most expensive screens in our iPhone price list. Every model has an OLED panel with the Dynamic Island, and the 16 Pro and 16 Pro Max add bigger 6.3-inch and 6.9-inch 120Hz ProMotion screens with thinner borders. Here's what an iPhone 16, 16 Plus, 16 Pro or 16 Pro Max screen replacement costs in Malaysia and what to check before you pay.",
+    sections: [
+      {
+        heading: "iPhone 16 Series Screen Replacement Cost",
+        content: [
+          "iPhone 16 / 16 Plus / 16 Pro / 16 Pro Max: RM 550 – RM 950",
+          "The iPhone 16 and 16 Plus sit toward the lower end of the range.",
+          "The 16 Pro and 16 Pro Max sit toward the upper end. Their ProMotion OLED panels are larger and harder to source in soft OLED or original grade.",
+          "We quote the exact price after a free check, before any work starts.",
+        ],
+      },
+      {
+        heading: "Signs your iPhone 16 screen needs replacing",
+        content: [
+          "Cracked glass, even if touch still works. Cracks spread and let dust and moisture in.",
+          "Green, pink or white lines across the display after a drop.",
+          "Black spots or a purple patch that keeps growing. That is damage to the OLED layer.",
+          "Touch that misses taps or types on its own (ghost touch).",
+          "The screen stays black while the phone still rings or vibrates.",
+        ],
+      },
+      {
+        heading: "Quick checks before you book",
+        content: [
+          "Force restart the phone: press volume up, then volume down, then hold the side button until the Apple logo shows. A frozen phone can look like a dead screen.",
+          "If the screen is black, call the phone or plug it in. If it rings, vibrates or chimes, the phone is alive and the screen is the likely fault.",
+          "Take off any thick screen protector and check the glass underneath. Some cracks only exist in the protector.",
+          "Back up the phone to iCloud or a computer if you still can. A screen repair does not touch your data, but a backup is good practice before any repair.",
+        ],
+      },
+      {
+        heading: "Which part grade to pick",
+        content: [
+          "Aftermarket LCD: the cheapest option. On an OLED iPhone, blacks look grey, the panel sits a little thicker and battery life drops slightly. Fine as a stopgap.",
+          "Hard OLED: a real OLED panel with good colours. A sensible middle choice for the iPhone 16 and 16 Plus.",
+          "Soft OLED: the closest to the factory screen in colour, brightness and feel. The one we usually recommend for the 16 Pro and 16 Pro Max.",
+          "Original-grade: costs the most and looks and feels stock.",
+          "On the 16 Pro and Pro Max, ask for a panel that supports 120Hz. Some cheaper parts run at 60Hz only, and scrolling feels noticeably less smooth.",
+          "Stock of the higher grades for the iPhone 16 series changes week to week. We confirm what we have before you come in.",
+        ],
+      },
+      {
+        heading: "Will Face ID and True Tone still work?",
+        content:
+          "Face ID is not affected by a screen replacement done properly, because the Face ID sensors stay in the phone. We transfer the original screen data where possible so True Tone keeps working. iOS will show a display notice in Settings after a third-party screen change. It does not change how you use the phone.",
+      },
+      {
+        heading: "How the repair works",
+        content: [
+          "We check the phone first: Face ID, cameras, speakers, charging and the frame. A bent frame changes the quote, so we tell you before we start.",
+          "We open the phone from the front, disconnect the battery and move the earpiece and sensor parts to the new screen.",
+          "The new screen goes in with fresh adhesive so the phone seals properly again.",
+          "We test touch, brightness, True Tone, refresh rate on Pro models, Face ID, the front camera and the Camera Control button before handover.",
+        ],
+      },
+      {
+        heading: "Should you use AppleCare+ or a repair shop?",
+        content:
+          "Many iPhone 16 phones are still inside Apple's warranty period, so check your coverage first. If you have AppleCare+, use it. Without cover, a RM 550–950 screen here is the cheaper route and you get the phone back the same day. If the battery health in Settings has already dropped below about 80%, ask us to replace the battery in the same visit (RM 300–450 for the iPhone 16 series), since the phone is already open.",
+      },
+      {
+        heading: "How long does it take?",
+        content:
+          "30 to 45 minutes for most iPhone 16 screens. WhatsApp us your exact model and the part grade you want, and we'll confirm the screen is in stock before you come in. Walk-ins are fine.",
+      },
+    ],
+    relatedServices: [
+      { label: "iPhone 16 Screen Replacement", href: "/iphone/16/screen-replacement" },
+      { label: "iPhone 16 Pro Max Screen Replacement", href: "/iphone/16-pro-max/screen-replacement" },
+      { label: "iPhone Screen Replacement Cost Guide", href: "/guides/iphone-screen-replacement-cost-malaysia" },
+      { label: "iPhone 15 Screen Replacement Cost Guide", href: "/guides/iphone-15-screen-replacement-cost-malaysia" },
+      { label: "iPhone Back Glass Replacement Cost Guide", href: "/guides/iphone-back-glass-replacement-cost-malaysia" },
       { label: "iPhone Battery Replacement Cost Guide", href: "/guides/iphone-battery-replacement-cost-malaysia" },
       { label: "All iPhone Repairs", href: "/iphone" },
     ],
