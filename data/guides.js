@@ -1059,6 +1059,92 @@ export const guides = [
       { label: "Tablet Screen Repair", href: "/devices/tablet/lcd-screen-touchscreen" },
       { label: "Tablet Battery Replacement", href: "/devices/tablet/battery" },
       { label: "iPad Water Damage Repair", href: "/devices/tablet/water-damage" },
+      { label: "iPad Pro Screen Replacement Cost Guide", href: "/guides/ipad-pro-screen-replacement-cost-malaysia" },
+    ],
+  },
+  {
+    slug: "ipad-pro-screen-replacement-cost-malaysia",
+    category: "cost-guide",
+    datePublished: "2026-12-15",
+    dateModified: "2026-12-15",
+    title: "iPad Pro Screen Replacement Cost in Malaysia (2026)",
+    metaTitle: "iPad Pro Screen Replacement Price Malaysia 2026 | Fix It Jerry KL",
+    metaDescription:
+      "iPad Pro screen replacement in Malaysia costs RM 600–1,200. Prices for the 11-inch, 12.9-inch and 13-inch M1, M2 and M4 models, plus repair time in KL.",
+    intro:
+      "The iPad Pro has the most expensive screen of any iPad. Every model runs at 120Hz with ProMotion, the 12.9-inch M1 and M2 use a mini-LED panel, and the M4 models moved to a thinner OLED display. Here's what an iPad Pro screen replacement costs in Malaysia, model by model, and what to check before you pay.",
+    sections: [
+      {
+        heading: "iPad Pro Screen Replacement Cost by Model",
+        content: [
+          "iPad Pro 11-inch M1 / M2: RM 600 – RM 1,000",
+          "iPad Pro 11-inch M4 (OLED): RM 600 – RM 1,000, toward the upper end",
+          "iPad Pro 12.9-inch M1 / M2 (mini-LED): RM 800 – RM 1,200",
+          "iPad Pro 13-inch M4 (OLED): RM 800 – RM 1,200, toward the upper end",
+          "We quote the exact price after a free check, before any work starts.",
+        ],
+      },
+      {
+        heading: "Signs your iPad Pro screen needs replacing",
+        content: [
+          "Cracked glass, even if touch still works. Cracks spread with case flex and let dust in.",
+          "Lines, coloured patches or a dark spot that grows after a drop.",
+          "Dead zones where touch or the Apple Pencil stops responding.",
+          "Ghost touches: the iPad opens apps or types on its own.",
+          "The screen stays black while the iPad still makes sounds or shows up on your computer.",
+        ],
+      },
+      {
+        heading: "Quick checks before you book",
+        content: [
+          "Force restart: press volume up, then volume down, then hold the top button until the Apple logo shows. A frozen iPad can look like a dead screen.",
+          "If the screen is black, plug it in or connect it to a Mac. If it chimes or shows up in Finder, the iPad is alive and the display is the likely fault.",
+          "Take off any screen protector or paper-feel film and check the glass underneath.",
+          "Back up to iCloud or a computer if you still can. A screen repair does not touch your data, but a backup is good practice before any repair.",
+        ],
+      },
+      {
+        heading: "Why iPad Pro screens cost more than other iPads",
+        content: [
+          "ProMotion 120Hz panels cost more than the 60Hz screens on the base iPad and iPad Air.",
+          "The 12.9-inch M1 and M2 use a mini-LED backlight with thousands of dimming zones. That makes the part expensive.",
+          "The M4 models use a tandem OLED panel that is very thin, so parts are scarcer and the job needs more care.",
+          "The display is fully laminated: glass, touch layer and panel are one unit, so a cracked front means the whole assembly is replaced.",
+          "Bigger screen means more adhesive and more time to lift the old panel without bending the thin frame.",
+        ],
+      },
+      {
+        heading: "Will Face ID and the Apple Pencil still work?",
+        content:
+          "Yes, when the repair is done properly. Face ID sits in the bezel next to the display, so we work around those sensors and test Face ID before handover. We also test Apple Pencil pairing, charging on the magnetic edge, and drawing across the whole screen. If Face ID was already broken by the drop, we tell you before we start.",
+      },
+      {
+        heading: "How the repair works",
+        content: [
+          "We check the iPad first: Face ID, cameras, speakers, charging and the frame. A bent frame changes the quote, so we tell you before any work.",
+          "We heat the edges to soften the adhesive and lift the broken screen slowly, so the thin frame and the parts underneath stay safe.",
+          "The new display goes in with fresh adhesive so it sits flat and seals properly.",
+          "We test touch in every corner, brightness, ProMotion, Face ID, the Apple Pencil and the speakers before you collect it.",
+        ],
+      },
+      {
+        heading: "Is it worth repairing?",
+        content:
+          "Almost always. A new iPad Pro costs several thousand ringgit, so a RM 600–1,200 screen is the cheaper route if the rest of the tablet is healthy. Check AppleCare+ first if you have it. If the battery has been draining fast, ask us to replace it in the same visit (RM 350–550 for the 11-inch, RM 400–650 for the 12.9-inch and 13-inch), since the screen is already off.",
+      },
+      {
+        heading: "How long does it take?",
+        content:
+          "1 to 3 hours for most iPad Pro screens, longer for the 12.9-inch and 13-inch models because of the extra adhesive. WhatsApp us your exact model (Settings > General > About shows it) and we'll confirm the screen is in stock before you come in.",
+      },
+    ],
+    relatedServices: [
+      { label: "iPad Pro 11-inch M1 Screen Replacement", href: "/ipad/pro-11-m1/screen-replacement" },
+      { label: "iPad Pro 12.9-inch M2 Screen Replacement", href: "/ipad/pro-12-m2/screen-replacement" },
+      { label: "iPad Pro 13-inch M4 Screen Replacement", href: "/ipad/pro-13-m4/screen-replacement" },
+      { label: "iPad Screen Repair Cost Guide", href: "/guides/ipad-screen-repair-cost-malaysia" },
+      { label: "iPad Battery Replacement Cost Guide", href: "/guides/ipad-battery-replacement-cost-malaysia" },
+      { label: "All iPad Repairs", href: "/ipad" },
     ],
   },
   {
@@ -2319,6 +2405,7 @@ export const guides = [
       { label: "iPad 9th Gen Battery Replacement", href: "/ipad/9th-gen/battery-replacement" },
       { label: "iPad Air M1 Battery Replacement", href: "/ipad/air-m1/battery-replacement" },
       { label: "iPad Pro 11 Battery Replacement", href: "/ipad/pro-11-m1/battery-replacement" },
+      { label: "iPad Pro Screen Replacement Cost Guide", href: "/guides/ipad-pro-screen-replacement-cost-malaysia" },
       { label: "All iPad Repairs", href: "/ipad" },
     ],
   },
