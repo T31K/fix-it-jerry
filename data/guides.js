@@ -1060,6 +1060,7 @@ export const guides = [
       { label: "Tablet Battery Replacement", href: "/devices/tablet/battery" },
       { label: "iPad Water Damage Repair", href: "/devices/tablet/water-damage" },
       { label: "iPad Pro Screen Replacement Cost Guide", href: "/guides/ipad-pro-screen-replacement-cost-malaysia" },
+      { label: "iPad Air Repair Cost Guide", href: "/guides/ipad-air-repair-cost-malaysia" },
     ],
   },
   {
@@ -1142,6 +1143,86 @@ export const guides = [
       { label: "iPad Pro 11-inch M1 Screen Replacement", href: "/ipad/pro-11-m1/screen-replacement" },
       { label: "iPad Pro 12.9-inch M2 Screen Replacement", href: "/ipad/pro-12-m2/screen-replacement" },
       { label: "iPad Pro 13-inch M4 Screen Replacement", href: "/ipad/pro-13-m4/screen-replacement" },
+      { label: "iPad Screen Repair Cost Guide", href: "/guides/ipad-screen-repair-cost-malaysia" },
+      { label: "iPad Battery Replacement Cost Guide", href: "/guides/ipad-battery-replacement-cost-malaysia" },
+      { label: "iPad Air Repair Cost Guide", href: "/guides/ipad-air-repair-cost-malaysia" },
+      { label: "All iPad Repairs", href: "/ipad" },
+    ],
+  },
+  {
+    slug: "ipad-air-repair-cost-malaysia",
+    category: "cost-guide",
+    datePublished: "2026-12-16",
+    dateModified: "2026-12-16",
+    title: "iPad Air Screen and Battery Cost in Malaysia (2026)",
+    metaTitle: "iPad Air Screen & Battery Price Malaysia 2026 | Fix It Jerry KL",
+    metaDescription:
+      "iPad Air screen replacement in Malaysia costs RM 400–700 and a battery RM 300–480. Prices for the Air M1 and M2 (11 and 13-inch), plus repair time in KL.",
+    intro:
+      "The iPad Air sits between the base iPad and the iPad Pro, and so do its repair prices. The screen and the battery are the two repairs we see most on it, and both start with the same step: lifting the glued-down display. Here's what each one costs in Malaysia, model by model, and how to tell which one your iPad Air needs.",
+    sections: [
+      {
+        heading: "iPad Air Repair Cost by Model",
+        content: [
+          "iPad Air M1 (5th gen) screen: RM 400 – RM 700",
+          "iPad Air M2 11-inch screen: RM 400 – RM 700",
+          "iPad Air M2 13-inch screen: RM 800 – RM 1,200",
+          "iPad Air M1 / M2 11-inch battery: RM 300 – RM 480",
+          "iPad Air M2 13-inch battery: RM 350 – RM 600",
+          "Charging port repair (all USB-C Air models): RM 200 – RM 400",
+          "Older Air models (Air 2, 3 and 4) and the newer M3 and M4 Air: quoted after a free check, before any work starts.",
+        ],
+      },
+      {
+        heading: "Screen or battery? Signs to look for",
+        content: [
+          "Cracked glass, lines, colour patches or a dark spot after a drop: the screen.",
+          "Touch dead zones, ghost touches or the Apple Pencil skipping in one area: usually the screen.",
+          "Drops from 100% to 70% within an hour, dies overnight or shuts down with charge left: the battery.",
+          "The screen edge is lifting away from the frame: often a swelling battery pushing from inside. Stop charging it and bring it in soon.",
+          "Charges only at an angle or not at all: often lint in the USB-C port, sometimes the port itself.",
+        ],
+      },
+      {
+        heading: "Quick checks before you book",
+        content: [
+          "Find your model in Settings > General > About. The M1 Air is the 5th generation, and the M2 comes in 11-inch and 13-inch sizes with different prices.",
+          "Not sure if it's the battery or the charger? We run a free battery health check when you walk in.",
+          "Force restart: press volume up, then volume down, then hold the top button until the Apple logo shows. A frozen iPad can look like a dead screen.",
+          "Try a different USB-C cable and charger, and look inside the port with a torch for lint.",
+          "Back up to iCloud or a computer if you can. These repairs do not touch your data, but a backup is good practice before any repair.",
+        ],
+      },
+      {
+        heading: "Why the screen comes off for both repairs",
+        content:
+          "The iPad Air display is fully laminated: glass, touch layer and panel are one glued unit, so a cracked front means the whole assembly is replaced. The battery sits underneath it, glued to the frame. To reach the battery we heat the edges, lift the screen slowly so it does not crack, then free the battery from its adhesive. That is why an iPad battery costs more than an iPhone battery, and why doing both in one visit saves you a second opening.",
+      },
+      {
+        heading: "How the repair works",
+        content: [
+          "We check the iPad first: touch, cameras, speakers, charging, Touch ID in the top button and the frame. A bent frame changes the quote, so we tell you before any work.",
+          "The screen is heated and lifted with thin tools so the frame and the parts underneath stay safe.",
+          "A new screen or battery goes in, and the display is sealed back down with fresh adhesive.",
+          "We test touch in every corner, brightness, Touch ID, the Apple Pencil, charging and a battery charge cycle before you collect it.",
+        ],
+      },
+      {
+        heading: "Is it worth repairing?",
+        content:
+          "Usually yes. A new iPad Air costs a few thousand ringgit, so a RM 300–700 repair makes sense when the rest of the tablet works well. If the screen is cracked and the battery is also tired, ask for both in the same visit, since the screen is already off. On an older Air with heavy wear, we'll tell you straight if the repair cost gets close to what the tablet is worth.",
+      },
+      {
+        heading: "How long does it take?",
+        content:
+          "1 to 3 hours for most iPad Air screens and 1 to 2 hours for a battery, longer for the 13-inch M2 because of the extra adhesive. WhatsApp us your exact model and we'll confirm the part is in stock before you come in.",
+      },
+    ],
+    relatedServices: [
+      { label: "iPad Air M1 Screen Replacement", href: "/ipad/air-m1/screen-replacement" },
+      { label: "iPad Air M2 Screen Replacement", href: "/ipad/air-m2/screen-replacement" },
+      { label: "iPad Air M1 Battery Replacement", href: "/ipad/air-m1/battery-replacement" },
+      { label: "iPad Air M2 Battery Replacement", href: "/ipad/air-m2/battery-replacement" },
       { label: "iPad Screen Repair Cost Guide", href: "/guides/ipad-screen-repair-cost-malaysia" },
       { label: "iPad Battery Replacement Cost Guide", href: "/guides/ipad-battery-replacement-cost-malaysia" },
       { label: "All iPad Repairs", href: "/ipad" },
@@ -2406,6 +2487,7 @@ export const guides = [
       { label: "iPad Air M1 Battery Replacement", href: "/ipad/air-m1/battery-replacement" },
       { label: "iPad Pro 11 Battery Replacement", href: "/ipad/pro-11-m1/battery-replacement" },
       { label: "iPad Pro Screen Replacement Cost Guide", href: "/guides/ipad-pro-screen-replacement-cost-malaysia" },
+      { label: "iPad Air Repair Cost Guide", href: "/guides/ipad-air-repair-cost-malaysia" },
       { label: "All iPad Repairs", href: "/ipad" },
     ],
   },
