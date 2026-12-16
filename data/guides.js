@@ -1061,6 +1061,7 @@ export const guides = [
       { label: "iPad Water Damage Repair", href: "/devices/tablet/water-damage" },
       { label: "iPad Pro Screen Replacement Cost Guide", href: "/guides/ipad-pro-screen-replacement-cost-malaysia" },
       { label: "iPad Air Repair Cost Guide", href: "/guides/ipad-air-repair-cost-malaysia" },
+      { label: "iPad 9th & 10th Gen Repair Cost Guide", href: "/guides/ipad-9th-10th-gen-repair-cost-malaysia" },
     ],
   },
   {
@@ -1223,6 +1224,88 @@ export const guides = [
       { label: "iPad Air M2 Screen Replacement", href: "/ipad/air-m2/screen-replacement" },
       { label: "iPad Air M1 Battery Replacement", href: "/ipad/air-m1/battery-replacement" },
       { label: "iPad Air M2 Battery Replacement", href: "/ipad/air-m2/battery-replacement" },
+      { label: "iPad Screen Repair Cost Guide", href: "/guides/ipad-screen-repair-cost-malaysia" },
+      { label: "iPad Battery Replacement Cost Guide", href: "/guides/ipad-battery-replacement-cost-malaysia" },
+      { label: "All iPad Repairs", href: "/ipad" },
+    ],
+  },
+  {
+    slug: "ipad-9th-10th-gen-repair-cost-malaysia",
+    category: "cost-guide",
+    datePublished: "2026-12-17",
+    dateModified: "2026-12-17",
+    title: "iPad 9th and 10th Gen Repair Cost (2026)",
+    metaTitle: "iPad 9th & 10th Gen Repair Price Malaysia 2026 | Fix It Jerry KL",
+    metaDescription:
+      "iPad 9th and 10th gen screen replacement in Malaysia costs RM 300–500 and a battery RM 250–380. Prices for the base iPad and A16, plus repair time in KL.",
+    intro:
+      "The base iPad is the one families, students and schools buy most, so it is also the one we fix most. The screen and the battery are the two big repairs, and on the 9th and 10th gen they are also the cheapest iPad repairs we do. Here's what each one costs in Malaysia, how the 9th gen and 10th gen differ on the bench, and how to tell which repair yours needs.",
+    sections: [
+      {
+        heading: "iPad 9th and 10th Gen Repair Cost",
+        content: [
+          "iPad 9th gen (10.2-inch, 2021) screen: RM 300 – RM 500",
+          "iPad 10th gen (10.9-inch, 2022) screen: RM 300 – RM 500",
+          "iPad 9th / 10th gen battery: RM 250 – RM 380",
+          "Charging port repair (Lightning on the 9th gen, USB-C on the 10th gen): RM 200 – RM 400",
+          "Water damage repair: RM 250 – RM 700, quoted after a free check",
+          "iPad A16 (11th gen, 2025) and older base iPads (8th gen and earlier): quoted after a free check, before any work starts.",
+        ],
+      },
+      {
+        heading: "9th gen vs 10th gen: why the screen job differs",
+        content: [
+          "The 9th gen has a home button and a separate glass digitizer on top of the LCD. A cracked front glass with a clean picture underneath can often be fixed by replacing the glass alone, which keeps the cost at the low end of the range.",
+          "The 10th gen has no home button and a laminated display, so the glass and the LCD are one part. A crack means the whole display assembly is replaced.",
+          "The 9th gen home button carries Touch ID, and it is paired to that iPad. We move your original button to the new glass so Touch ID keeps working.",
+          "The 10th gen has Touch ID in the top button instead, so the screen swap does not affect it.",
+        ],
+      },
+      {
+        heading: "Screen or battery? Signs to look for",
+        content: [
+          "Cracked glass, lines, colour patches or a black screen with sound still working after a drop: the screen.",
+          "Touch dead zones or ghost touches in one corner: usually the screen or its digitizer.",
+          "Drops from 100% to 70% within an hour of YouTube or browsing, or dies overnight on standby: the battery.",
+          "The screen edge is lifting away from the frame: often a swelling battery pushing from inside. Stop charging it and bring it in soon.",
+          "Charges only at an angle or not at all: often lint in the port, sometimes the port itself.",
+        ],
+      },
+      {
+        heading: "Quick checks before you book",
+        content: [
+          "Find your model in Settings > General > About. A home button on the front means a 9th gen or older. No home button and a USB-C port means a 10th gen or the A16.",
+          "Not sure if it's the battery or the charger? We run a free battery health check when you walk in.",
+          "Force restart a 9th gen by holding the home button and the top button until the Apple logo shows. On a 10th gen press volume up, then volume down, then hold the top button. A frozen iPad can look like a dead screen.",
+          "Try a different cable and charger, and look inside the port with a torch for lint.",
+          "Back up to iCloud or a computer if you can. These repairs do not touch your data, but a backup is good practice before any repair.",
+        ],
+      },
+      {
+        heading: "How the repair works",
+        content: [
+          "We check the iPad first: touch, cameras, speakers, charging, Touch ID and the frame. A bent frame changes the quote, so we tell you before any work.",
+          "The screen is heated and lifted with thin tools so the frame and the parts underneath stay safe. The battery sits under the screen, glued to the frame, so a battery job starts the same way.",
+          "A new screen or battery goes in, and the display is sealed back down with fresh adhesive.",
+          "We test touch in every corner, brightness, Touch ID, charging and a battery charge cycle before you collect it.",
+        ],
+      },
+      {
+        heading: "Is it worth repairing?",
+        content:
+          "Usually yes. A RM 250–500 repair is well under the price of a new iPad, and a 9th or 10th gen with a fresh screen or battery still handles school work, video calls and Netflix fine. If the screen is cracked and the battery is also tired, ask for both in the same visit, since the screen is already off. On a heavily worn older iPad, we'll tell you straight if the repair cost gets close to what the tablet is worth.",
+      },
+      {
+        heading: "How long does it take?",
+        content:
+          "1 to 3 hours for most 9th and 10th gen screens and 1 to 2 hours for a battery. WhatsApp us your exact model and we'll confirm the part is in stock before you come in.",
+      },
+    ],
+    relatedServices: [
+      { label: "iPad 9th Gen Screen Replacement", href: "/ipad/9th-gen/screen-replacement" },
+      { label: "iPad 10th Gen Screen Replacement", href: "/ipad/10th-gen/screen-replacement" },
+      { label: "iPad 9th Gen Battery Replacement", href: "/ipad/9th-gen/battery-replacement" },
+      { label: "iPad 10th Gen Battery Replacement", href: "/ipad/10th-gen/battery-replacement" },
       { label: "iPad Screen Repair Cost Guide", href: "/guides/ipad-screen-repair-cost-malaysia" },
       { label: "iPad Battery Replacement Cost Guide", href: "/guides/ipad-battery-replacement-cost-malaysia" },
       { label: "All iPad Repairs", href: "/ipad" },
@@ -2488,6 +2571,7 @@ export const guides = [
       { label: "iPad Pro 11 Battery Replacement", href: "/ipad/pro-11-m1/battery-replacement" },
       { label: "iPad Pro Screen Replacement Cost Guide", href: "/guides/ipad-pro-screen-replacement-cost-malaysia" },
       { label: "iPad Air Repair Cost Guide", href: "/guides/ipad-air-repair-cost-malaysia" },
+      { label: "iPad 9th & 10th Gen Repair Cost Guide", href: "/guides/ipad-9th-10th-gen-repair-cost-malaysia" },
       { label: "All iPad Repairs", href: "/ipad" },
     ],
   },
