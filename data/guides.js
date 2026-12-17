@@ -372,6 +372,7 @@ export const guides = [
       { label: "S24 Ultra Screen Replacement Cost Guide", href: "/guides/samsung-s24-screen-replacement-cost-malaysia" },
       { label: "S22 Ultra Screen Replacement Cost Guide", href: "/guides/samsung-s22-ultra-screen-replacement-cost-malaysia" },
       { label: "S21 Ultra Screen Replacement Cost Guide", href: "/guides/samsung-s21-screen-replacement-cost-malaysia" },
+      { label: "Z Flip and Z Fold Screen Replacement Cost Guide", href: "/guides/samsung-z-flip-fold-screen-replacement-cost-malaysia" },
     ],
   },
   {
@@ -669,6 +670,89 @@ export const guides = [
       { label: "Samsung S21+ Screen Replacement", href: "/samsung/s21-plus/screen-replacement" },
       { label: "Samsung Screen Replacement Cost Guide", href: "/guides/samsung-screen-replacement-cost-malaysia" },
       { label: "S22 Ultra Screen Replacement Cost Guide", href: "/guides/samsung-s22-ultra-screen-replacement-cost-malaysia" },
+    ],
+  },
+  {
+    slug: "samsung-z-flip-fold-screen-replacement-cost-malaysia",
+    category: "cost-guide",
+    datePublished: "2026-12-18",
+    dateModified: "2026-12-18",
+    title: "Galaxy Z Flip and Fold Screen Cost (2026)",
+    metaTitle: "Samsung Z Flip & Z Fold Screen Replacement Price Malaysia 2026 | Fix It Jerry KL",
+    metaDescription:
+      "Samsung Z Flip screen replacement in Malaysia costs RM 500–900. Z Fold inner screen costs RM 800–1,200. Prices, crease and hinge faults, repair time in KL.",
+    intro:
+      "Foldable screens are the most expensive displays Samsung makes, and they wear out in ways a normal phone screen never does: a line along the crease, a peeling screen protector, or a dead half after a drop. Here's what a Galaxy Z Flip or Z Fold screen replacement costs in Kuala Lumpur, which screen you actually need, and when the repair is worth it.",
+    sections: [
+      {
+        heading: "Samsung Z Flip and Z Fold Screen Replacement Cost",
+        content: [
+          "Galaxy Z Flip series (Flip 3, 4, 5, 6): RM 500 – RM 900 (outer or inner screen)",
+          "Galaxy Z Fold series (Fold 3, 4, 5, 6): RM 800 – RM 1,200 (inner foldable screen)",
+          "Z Fold cover (outer) screen: quoted after a free check, since the price changes a lot by model",
+          "Z Flip or Z Fold back glass: RM 200 – RM 350",
+          "Battery replacement while it's open: RM 250 – RM 380 (Flip, dual battery) or RM 280 – RM 400 (Fold, dual battery)",
+          "The range depends on the model, the part grade and whether the frame or hinge is damaged. We quote the exact price after a free check.",
+        ],
+      },
+      {
+        heading: "Inner screen or outer screen?",
+        content: [
+          "The inner screen is the big folding panel. It is a flexible AMOLED covered by Ultra Thin Glass (UTG) and a factory screen protector, and it is the expensive one.",
+          "The outer screen is the small cover display on the Flip, or the full-size cover screen on the Fold. It is a normal rigid AMOLED and usually costs less.",
+          "Many people only crack the outer screen. Check both before you book, and send us a photo of each on WhatsApp so we quote the right part.",
+        ],
+      },
+      {
+        heading: "Signs your foldable screen needs replacing",
+        content: [
+          "A vertical or horizontal line along the fold that stays on every screen. This is the most common foldable fault and it usually gets longer over time.",
+          "Half of the inner screen goes black, flickers, or shows green and pink lines after a drop or after a lot of folding.",
+          "A dent or crack in the crease that you can feel through the screen protector.",
+          "Touch that stops working along the fold or on one side of the screen.",
+          "The cover screen is cracked or black while the inner screen still works fine.",
+          "The factory screen protector is bubbling or peeling. This one does not always need a new screen, see below.",
+        ],
+      },
+      {
+        heading: "Peeling screen protector: do you need a new screen?",
+        content:
+          "Not always. The inner screen ships with a factory protector bonded on top of the UTG, and it lifts at the edges or along the crease after a year or two. If the display underneath shows no lines or black spots, a new protector can be enough. Don't peel it off yourself. The UTG under it is thin enough to damage with a fingernail, and pressing on the bare panel can kill the display. Bring it in and we'll check before we quote a screen.",
+      },
+      {
+        heading: "Why foldable screens cost more",
+        content: [
+          "The inner panel is a flexible AMOLED with Ultra Thin Glass on top, which costs far more to make than a rigid flagship screen.",
+          "The display cable runs through the hinge, so the phone has to come apart on both sides to fit a new inner screen.",
+          "The inner screen of the Fold is close to tablet size, which puts it in the top price tier.",
+          "Genuine panels for the newest Flip and Fold models are harder to source in the first year after launch.",
+        ],
+      },
+      {
+        heading: "How the repair works",
+        content: [
+          "We check the phone first: both screens, touch, the hinge, cameras, charging and the frame. A bent frame or a loose hinge changes the quote, so we tell you before we start.",
+          "We heat and lift the back glass on each side, disconnect both batteries, and free the display cables routed through the hinge.",
+          "The damaged screen comes off, the new panel goes in, and we fit fresh adhesive so the phone seals properly again.",
+          "We test touch across the whole fold, open and close the phone many times, then check brightness, refresh rate, the fingerprint sensor and the cameras before handover.",
+        ],
+      },
+      {
+        heading: "Is it worth repairing a Z Flip or Z Fold?",
+        content:
+          "Usually yes. A new Z Fold costs several times the price of an inner screen, and a new Z Flip costs far more than RM 500–900. The repair makes the most sense on the Flip 4 and newer and the Fold 4 and newer, which still get Samsung security updates. On a Flip 3 or Fold 3, tell us about any other faults first, like a weak hinge or a battery that drains fast, and we'll give you one honest total. If the batteries are tired, replace them in the same visit since the phone is already open.",
+      },
+      {
+        heading: "How long does it take?",
+        content:
+          "Outer screens take about 1-2 hours. Inner folding screens take 2-3 hours because both halves have to come apart. WhatsApp us your exact model and which screen is broken, and we'll confirm the part is ready before you come in. Walk-ins are fine.",
+      },
+    ],
+    relatedServices: [
+      { label: "Samsung Screen Replacement Cost Guide", href: "/guides/samsung-screen-replacement-cost-malaysia" },
+      { label: "Samsung Battery Replacement Cost Guide", href: "/guides/samsung-battery-replacement-cost-malaysia" },
+      { label: "Phone Back Glass Replacement Cost Guide", href: "/guides/phone-back-glass-replacement-cost-malaysia" },
+      { label: "Phone Screen Repair Cost Guide", href: "/guides/phone-screen-repair-cost-malaysia" },
     ],
   },
   {
