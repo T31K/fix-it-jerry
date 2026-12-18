@@ -1696,6 +1696,7 @@ export const guides = [
       { label: "Smartphone Data Recovery", href: "/devices/smartphone/data-recovery" },
       { label: "Laptop Data Recovery", href: "/devices/laptop/data-recovery" },
       { label: "Tablet Data Recovery", href: "/devices/tablet/data-recovery" },
+      { label: "How to Recover Data From a Dead Phone", href: "/guides/how-to-recover-data-from-dead-phone" },
     ],
   },
   {
@@ -3215,6 +3216,86 @@ export const guides = [
       { label: "Smartphone Power IC Repair", href: "/devices/smartphone/power-ic" },
       { label: "Water Damage Repair", href: "/devices/smartphone/water-damage" },
       { label: "OS Installation & Reformat", href: "/devices/smartphone/os-installation" },
+      { label: "Recover Data From a Dead Phone", href: "/guides/how-to-recover-data-from-dead-phone" },
+    ],
+  },
+  {
+    slug: "how-to-recover-data-from-dead-phone",
+    category: "symptom",
+    datePublished: "2026-12-19",
+    dateModified: "2026-12-19",
+    title: "How to Recover Data From a Dead Phone (KL Guide)",
+    metaTitle: "Recover Data From a Dead Phone in Malaysia 2026 | Fix It Jerry KL",
+    metaDescription:
+      "Phone dead, cracked or water damaged? Learn what to try first, what to avoid, and when to bring it in for data recovery in Kuala Lumpur (RM 200–800).",
+    intro:
+      "Your phone will not turn on and the photos, WhatsApp chats and contacts are still inside. Good news: the data lives on a storage chip that often survives even when the phone itself is dead. This guide shows what to try at home, what makes things worse, and when a technician can get your files out.",
+    sections: [
+      {
+        heading: "Step 1 — Work Out Why the Phone Is Dead",
+        content: [
+          "Plug it into a working charger for 15 minutes and look for any charging sign. A flat battery is the easiest case.",
+          "Screen black but you hear sounds, feel vibrations or see a faint glow: the phone is running, only the display has failed. Data is usually fully recoverable.",
+          "Phone got wet at any point: treat it as water damage and do not charge it.",
+          "Phone dropped or bent: the board or storage connection may be cracked, which needs a technician.",
+          "Stuck on the logo or restarting in a loop: a software problem. The data is normally still there.",
+        ],
+      },
+      {
+        heading: "Step 2 — Safe Things to Try at Home",
+        content: [
+          "Check your backups first: iCloud, Google Photos, Google One, Samsung Cloud, or a laptop backup. Many people find their photos are already there.",
+          "Log in to WhatsApp on a new phone with the same number and restore from the chat backup.",
+          "Cracked screen but phone responds: connect it to a computer or use a USB-OTG drive to copy photos before it gets worse.",
+          "Try a different cable, charger and wall socket before assuming the worst.",
+          "Hold the power button for 15 seconds, or use the force restart combination for your model.",
+        ],
+      },
+      {
+        heading: "What Not to Do",
+        content: [
+          "Do not put a wet phone in rice or charge it. Short circuits can destroy the storage chip.",
+          "Do not factory reset, restore or reinstall the OS if you want the old data.",
+          "Do not run recovery software on a phone with physical damage. It keeps the phone powered and can overwrite data.",
+          "Do not open the phone yourself. Prying can tear the screen and storage connectors.",
+          "Do not wait weeks. Corrosion on a wet phone keeps spreading.",
+        ],
+      },
+      {
+        heading: "How a Technician Gets the Data Out",
+        content: [
+          "Broken screen, phone still works: data is copied out over a cable or wirelessly. This is the cheapest and fastest case.",
+          "Won't boot, no liquid: the board is diagnosed and the fault (battery, Power IC, charging IC) is repaired just enough to power the phone and copy your files.",
+          "Water damage: ultrasonic cleaning, corrosion removal and board repair, then the data is copied out.",
+          "Storage chip problems: needs board-level work and is quoted after inspection.",
+        ],
+      },
+      {
+        heading: "Data Recovery Cost in Kuala Lumpur",
+        content: [
+          "Basic recovery (phone boots but screen broken): RM 200 – RM 350",
+          "Intermediate recovery (won't boot, no water damage): RM 300 – RM 500",
+          "Advanced recovery (water damage, board-level repair): RM 400 – RM 800",
+          "Encrypted or locked device: case-by-case, RM 500+",
+          "See the full breakdown in our phone data recovery cost guide.",
+        ],
+      },
+      {
+        heading: "When Recovery Is Not Possible",
+        content: [
+          "The storage chip is physically destroyed by fire or a heavy crush.",
+          "A factory reset was done and the phone was used a lot afterwards, so the old data was overwritten.",
+          "An iPhone with an unknown Apple ID and passcode, because encryption blocks access.",
+          "Severe corrosion on the circuits connected to storage after long water exposure.",
+          "We tell you this during the free diagnosis, before you pay for recovery work.",
+        ],
+      },
+    ],
+    relatedServices: [
+      { label: "Phone Data Recovery Cost", href: "/guides/phone-data-recovery-cost-malaysia" },
+      { label: "Smartphone Data Recovery", href: "/devices/smartphone/data-recovery" },
+      { label: "Water Damage Repair", href: "/devices/smartphone/water-damage" },
+      { label: "Phone Won't Turn On Guide", href: "/guides/phone-wont-turn-on" },
     ],
   },
   {
