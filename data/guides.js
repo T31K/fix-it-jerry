@@ -1569,7 +1569,87 @@ export const guides = [
       { label: "AirPods Cleaning Service", href: "/devices/airpods/airpods-cleaning" },
       { label: "AirPods Charging Case Repair", href: "/devices/airpods/airpods-case-repair" },
       { label: "AirPods Battery Replacement Cost", href: "/guides/airpods-battery-replacement-cost-malaysia" },
+      { label: "AirPods Cleaning Cost Guide", href: "/guides/airpods-cleaning-service-cost-malaysia" },
       { label: "Headphone Repair Cost Guide", href: "/guides/headphone-repair-cost-malaysia" },
+    ],
+  },
+  {
+    slug: "airpods-cleaning-service-cost-malaysia",
+    category: "cost-guide",
+    datePublished: "2026-12-20",
+    dateModified: "2026-12-20",
+    title: "AirPods Cleaning Cost in Malaysia (2026)",
+    metaTitle: "AirPods Cleaning Service Malaysia 2026 | Fix It Jerry KL",
+    metaDescription:
+      "AirPods cleaning service in Kuala Lumpur costs RM 60–120 and takes under an hour. See what it covers, safe DIY steps, and when cleaning will not be enough.",
+    intro:
+      "Muffled sound, one bud quieter than the other, or a bud that will not charge in the case are usually caused by earwax and dust, not by a dead part. A proper cleaning often fixes all three. Here is what an AirPods cleaning service costs in Malaysia, what it includes, and how to clean them safely at home first.",
+    sections: [
+      {
+        heading: "AirPods Cleaning Cost in Malaysia",
+        content: [
+          "Deep cleaning of AirPods, AirPods Pro or AirPods 3 (buds and case): RM 60 – RM 120",
+          "Time: 30 minutes to 1 hour, so most people wait while it is done",
+          "Charging case repair if cleaning is not enough: RM 100 – RM 300",
+          "Battery replacement if the buds still die fast after cleaning: RM 100 – RM 200 per earbud",
+          "We start with a free diagnosis and quote before any work begins.",
+        ],
+      },
+      {
+        heading: "What an AirPods Cleaning Service Includes",
+        content: [
+          "Cleaning of the speaker mesh and microphone grills with anti-static brushes and an alcohol solution.",
+          "Removing wax and gunk from the ear tip area and the vent holes.",
+          "Cleaning and disinfecting the case, including the charging contacts and the hinge area.",
+          "A sound check on both buds, plus a microphone, charging and pairing test before you collect.",
+        ],
+      },
+      {
+        heading: "Signs Your AirPods Need Cleaning",
+        content: [
+          "Sound is quiet or muffled on one side or both.",
+          "One bud does not charge in the case, or the case light does not come on for it.",
+          "Callers say your voice is faint or muffled.",
+          "Visible wax or dust on the speaker mesh, or dirt around the metal tips.",
+          "The lid feels stiff or gritty when it opens and closes.",
+        ],
+      },
+      {
+        heading: "How to Clean AirPods at Home",
+        content: [
+          "Wipe the outside of each bud with a soft, dry, lint-free cloth.",
+          "Use a dry cotton bud or a clean soft-bristle brush on the speaker mesh. Brush gently and do not push dirt inward.",
+          "Clean the metal charging tips on each bud and the contacts inside the case with a dry cotton bud.",
+          "Clear lint from the case port with a wooden toothpick, then wipe the case with a slightly damp cloth.",
+          "Never use water, sharp metal or compressed air on the speaker mesh, and never soak the buds.",
+        ],
+      },
+      {
+        heading: "When Cleaning Will Not Be Enough",
+        content: [
+          "Battery life stays under 2 hours on a full charge after cleaning: the battery is worn.",
+          "The case will not charge even with a clean port and a different cable: case port or battery fault.",
+          "Sound crackles or cuts out: a connectivity or speaker fault, which needs a diagnosis.",
+          "The AirPods were dropped in water: stop using them and bring them in quickly.",
+          "Our free diagnosis tells you which of these it is before you pay for anything.",
+        ],
+      },
+      {
+        heading: "Is a Cleaning Service Worth It?",
+        content:
+          "For RM 60 to RM 120, a cleaning is the cheapest AirPods fix there is, and it often brings back full volume. That is far less than a new pair or a battery swap. Home cleaning helps with surface dirt, but wax packed behind the mesh and grime in the case hinge need the buds opened up and cleaned with proper tools. If the cleaning does not solve the fault, you still only pay for what we did.",
+      },
+      {
+        heading: "How Long Does It Take?",
+        content:
+          "Cleaning takes 30 minutes to an hour. If the diagnosis shows a battery or case fault, battery replacement takes 1 to 2 hours per earbud and case repairs take 1 to 2 days, depending on parts.",
+      },
+    ],
+    relatedServices: [
+      { label: "AirPods Cleaning Service", href: "/devices/airpods/airpods-cleaning" },
+      { label: "AirPods Repair Cost Guide", href: "/guides/airpods-repair-cost-malaysia" },
+      { label: "AirPods Battery Replacement Cost", href: "/guides/airpods-battery-replacement-cost-malaysia" },
+      { label: "AirPods Charging Case Repair", href: "/devices/airpods/airpods-case-repair" },
     ],
   },
   {
