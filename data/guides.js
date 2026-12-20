@@ -448,6 +448,80 @@ export const guides = [
       { label: "Samsung Battery Replacement Cost Guide", href: "/guides/samsung-battery-replacement-cost-malaysia" },
       { label: "S24 Ultra Screen Replacement Cost Guide", href: "/guides/samsung-s24-screen-replacement-cost-malaysia" },
       { label: "S22 Ultra Screen Replacement Cost Guide", href: "/guides/samsung-s22-ultra-screen-replacement-cost-malaysia" },
+      { label: "Samsung S25 Repair Cost Guide", href: "/guides/samsung-s25-repair-cost-malaysia" },
+    ],
+  },
+  {
+    slug: "samsung-s25-repair-cost-malaysia",
+    category: "cost-guide",
+    datePublished: "2026-12-21",
+    dateModified: "2026-12-21",
+    title: "Samsung S25 Repair Cost in Malaysia (2026)",
+    metaTitle: "Samsung S25 Repair Cost Malaysia 2026: Screen, Battery | Fix It Jerry KL",
+    metaDescription:
+      "Samsung S25 screen replacement costs RM 500–800, S25 Ultra RM 600–1,000. Battery RM 220–320, back glass RM 150–280. KL price list.",
+    intro:
+      "The Galaxy S25 series is Samsung's 2025 flagship line: the S25, S25+ and S25 Ultra. Screen, battery and back glass are the three repairs we are asked about most on them. Here is what each costs in Kuala Lumpur, what changes the price between the three models, and how long each job takes.",
+    sections: [
+      {
+        heading: "Samsung S25 Repair Cost by Service",
+        content: [
+          "S25 / S25+ screen replacement: RM 500 – RM 800",
+          "S25 Ultra screen replacement: RM 600 – RM 1,000",
+          "S25 series battery replacement: RM 220 – RM 320",
+          "S25 series back glass replacement: RM 150 – RM 280",
+          "We quote the exact price after a free check, since the part grade and the condition of the frame both move the number.",
+        ],
+      },
+      {
+        heading: "S25 screen replacement",
+        content: [
+          "All three models use a Dynamic AMOLED 2X panel with a 120Hz refresh rate: 6.2-inch on the S25, 6.7-inch on the S25+ and 6.9-inch on the S25 Ultra.",
+          "The S25 Ultra costs the most because it has the largest panel, and that panel is the most delicate to lift out and fit.",
+          "Screen, touch layer and display are bonded as one piece, so a cracked front means a full display assembly. We re-enrol your fingerprint afterwards and test touch, brightness and 120Hz before handover.",
+          "Green or pink lines, black patches, ghost touches and a screen that stays dark while the phone still rings all point to the display, not the board.",
+        ],
+      },
+      {
+        heading: "S25 battery replacement",
+        content: [
+          "The battery is 4,000 mAh on the S25, 4,900 mAh on the S25+ and 5,000 mAh on the S25 Ultra. Samsung glues the back glass down, so the job starts with heating and lifting the glass.",
+          "Signs it is time: the phone drops from 40% to off, a bulging back, or charging that gets hot. A battery that only needs a charge twice a day can wait.",
+          "If the back glass needs replacing too, doing both in one visit saves a second reseal.",
+        ],
+      },
+      {
+        heading: "S25 back glass replacement",
+        content: [
+          "Samsung back covers come off with controlled heat and go back on with fresh adhesive. The adhesive seal is what keeps the IP68 water resistance, so we replace it every time.",
+          "A deep crack can reach the wireless charging coil. We test wireless charging after the repair.",
+          "This is the cheapest of the three jobs and takes about an hour.",
+        ],
+      },
+      {
+        heading: "S25, S25+ or S25 Ultra: which costs what",
+        content: [
+          "The S25 and S25+ share a price band for screens. The Ultra sits above them because of its larger panel.",
+          "Battery and back glass prices are close across the three. The size of the part changes the quote a little, and we tell you before we start.",
+        ],
+      },
+      {
+        heading: "Is it worth repairing an S25?",
+        content:
+          "Yes in most cases. The S25 series is a 2025 phone with years of Samsung software support left, so a new screen or battery keeps a current flagship running for far less than a replacement. If the phone has several faults, tell us all of them and we give you one honest total. Doing the battery in the same visit as a screen costs less labour since the phone is already open.",
+      },
+      {
+        heading: "How long does each repair take?",
+        content:
+          "Back glass: about an hour. Battery: about 45 minutes to an hour. Screen: 1-2 hours once the part is in. WhatsApp us your exact model and we will confirm the part is ready before you come in. Walk-ins are fine.",
+      },
+    ],
+    relatedServices: [
+      { label: "Samsung S25 Ultra Screen Replacement", href: "/samsung/s25-ultra/screen-replacement" },
+      { label: "Samsung S25 Battery Replacement", href: "/samsung/s25/battery-replacement" },
+      { label: "Samsung S25 Ultra Back Glass Repair", href: "/samsung/s25-ultra/back-glass-repair" },
+      { label: "Samsung Screen Replacement Cost Guide", href: "/guides/samsung-screen-replacement-cost-malaysia" },
+      { label: "Samsung Battery Replacement Cost Guide", href: "/guides/samsung-battery-replacement-cost-malaysia" },
     ],
   },
   {
