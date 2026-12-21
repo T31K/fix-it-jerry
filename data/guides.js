@@ -953,6 +953,7 @@ export const guides = [
       { label: "Apple Watch Series 9 Battery Replacement", href: "/apple-watch/series-9/battery-replacement" },
       { label: "Apple Watch Ultra 2 Battery Replacement", href: "/apple-watch/ultra-2/battery-replacement" },
       { label: "Apple Watch Screen Replacement", href: "/apple-watch/series-8/screen-replacement" },
+      { label: "Apple Watch SE Screen and Battery Cost", href: "/guides/apple-watch-se-repair-cost-malaysia" },
       { label: "Apple Watch Repair Cost Guide", href: "/guides/apple-watch-repair-cost-malaysia" },
     ],
   },
@@ -1033,6 +1034,93 @@ export const guides = [
       { label: "Apple Watch Crown & Button Repair", href: "/devices/apple_watch/applewatch-crown-button" },
       { label: "Apple Watch Screen Replacement Cost", href: "/guides/apple-watch-screen-replacement-cost-malaysia" },
       { label: "Apple Watch Battery Replacement Cost", href: "/guides/apple-watch-battery-replacement-cost-malaysia" },
+      { label: "Apple Watch SE Screen and Battery Cost", href: "/guides/apple-watch-se-repair-cost-malaysia" },
+    ],
+  },
+  {
+    slug: "apple-watch-se-repair-cost-malaysia",
+    category: "cost-guide",
+    datePublished: "2026-12-22",
+    dateModified: "2026-12-22",
+    title: "Apple Watch SE Screen and Battery Cost in Malaysia (2026)",
+    metaTitle: "Apple Watch SE Screen & Battery Price Malaysia 2026 | Fix It Jerry KL",
+    metaDescription:
+      "Apple Watch SE screen replacement in Malaysia costs RM 250–350 and a new battery RM 180–250. SE and SE 2 prices, signs and repair time in KL.",
+    intro:
+      "The Apple Watch SE has the lowest screen and battery prices in our Apple Watch list. That helps, because the watch itself is also the cheapest in the range, so the repair has to make sense against its value. Here's what an SE or SE 2 screen and battery cost in Malaysia, and how to decide if yours is worth fixing.",
+    sections: [
+      {
+        heading: "Apple Watch SE Screen and Battery Replacement Cost",
+        content: [
+          "Apple Watch SE / SE 2 screen replacement: RM 250 – RM 350",
+          "Apple Watch SE / SE 2 battery replacement: RM 180 – RM 250",
+          "Apple Watch SE 3 screen or battery: quoted after a free check",
+          "We confirm the exact price for your model and case size before any work starts.",
+        ],
+      },
+      {
+        heading: "Other Apple Watch SE Repair Prices",
+        content: [
+          "These ranges cover all the Apple Watch models we repair, so your SE quote depends on the fault.",
+          "Charging repair: RM 120 – RM 380",
+          "Digital Crown and side button repair: RM 150 – RM 400",
+          "Water damage repair: RM 180 – RM 600, depending on severity",
+        ],
+      },
+      {
+        heading: "Which Apple Watch SE do you have?",
+        content: [
+          "On the watch, go to Settings > General > About to see the model.",
+          "SE (1st generation): released in 2020, 40mm or 44mm.",
+          "SE 2 (2nd generation): released in 2022, 40mm or 44mm.",
+          "SE 3 (3rd generation): released in 2025, 40mm or 44mm, and the first SE with an Always-On display.",
+          "The case size is also printed on the back of the watch. Send us both the generation and the size, because a 40mm screen won't fit a 44mm case.",
+        ],
+      },
+      {
+        heading: "Signs your Apple Watch SE needs a new screen",
+        content: [
+          "Cracked or chipped glass, even when touch still works. A crack breaks the water seal.",
+          "Taps and swipes are missed, or the watch opens apps on its own.",
+          "Lines, dark patches or a black display while the watch still vibrates.",
+          "On an SE and SE 2 the display turns off when your wrist is down. That is normal, so raise your wrist or tap the glass before you assume the screen has failed.",
+        ],
+      },
+      {
+        heading: "Signs your Apple Watch SE needs a new battery",
+        content: [
+          "Maximum Capacity is below 80% in Settings > Battery > Battery Health.",
+          "A full charge no longer lasts the day with your usual use.",
+          "The watch shuts down during a workout with charge still showing.",
+          "The display is lifting away from the case. A swollen battery can cause this, so stop charging the watch and bring it in.",
+        ],
+      },
+      {
+        heading: "Can you replace just the glass?",
+        content:
+          "On the Apple Watch SE, the glass, touch layer and OLED panel are bonded into one part. We replace the full display so touch and brightness work evenly across the screen. We then fit a new seal around the case. Treat any opened watch as splash resistant and keep it out of the pool, because a repair seal does not come with Apple's factory water resistance rating.",
+      },
+      {
+        heading: "Is it worth repairing an Apple Watch SE?",
+        content: [
+          "SE 2 with one fault: usually yes. A battery or a screen costs RM 180 – RM 350, and the rest of the watch carries on as before.",
+          "SE (1st generation): it stops at watchOS 10, so a battery swap makes sense if you're happy with it as it is. For a screen, compare the quote with the price of a used SE 2 first.",
+          "Cracked screen and a weak battery together: ask for one quote for both, since the display has to come off for either repair.",
+          "Water damage plus a broken screen: replacing the watch often works out better. We'll tell you after the check.",
+        ],
+      },
+      {
+        heading: "How long does it take?",
+        content:
+          "A battery takes 1–2 hours. A screen usually takes 1–2 days, including the new seal and testing. WhatsApp us the generation, the case size and a photo of the damage, and we'll check that the part is in stock before you come in.",
+      },
+    ],
+    relatedServices: [
+      { label: "Apple Watch SE 2 Screen Replacement", href: "/apple-watch/se-2/screen-replacement" },
+      { label: "Apple Watch SE 2 Battery Replacement", href: "/apple-watch/se-2/battery-replacement" },
+      { label: "Apple Watch Screen Replacement Cost Guide", href: "/guides/apple-watch-screen-replacement-cost-malaysia" },
+      { label: "Apple Watch Battery Replacement Cost Guide", href: "/guides/apple-watch-battery-replacement-cost-malaysia" },
+      { label: "Apple Watch Repair Cost Guide", href: "/guides/apple-watch-repair-cost-malaysia" },
     ],
   },
   {
@@ -2055,6 +2143,7 @@ export const guides = [
       { label: "Apple Watch Series 9 Screen Replacement", href: "/apple-watch/series-9/screen-replacement" },
       { label: "Apple Watch Ultra Screen Replacement", href: "/apple-watch/ultra/screen-replacement" },
       { label: "Apple Watch Battery Replacement", href: "/apple-watch/series-8/battery-replacement" },
+      { label: "Apple Watch SE Screen and Battery Cost", href: "/guides/apple-watch-se-repair-cost-malaysia" },
       { label: "Apple Watch Repair Cost Guide", href: "/guides/apple-watch-repair-cost-malaysia" },
     ],
   },
