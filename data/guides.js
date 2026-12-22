@@ -315,6 +315,116 @@ export const guides = [
       { label: "iPhone 13 Battery Replacement", href: "/iphone/13/battery-replacement" },
       { label: "iPhone 14 Pro Battery Replacement", href: "/iphone/14-pro/battery-replacement" },
       { label: "iPhone 15 Pro Max Battery Replacement", href: "/iphone/15-pro-max/battery-replacement" },
+      { label: "iPhone Repair Price List", href: "/guides/iphone-repair-cost-malaysia" },
+    ],
+  },
+  {
+    slug: "iphone-repair-cost-malaysia",
+    category: "cost-guide",
+    datePublished: "2026-12-23",
+    dateModified: "2026-12-23",
+    title: "iPhone Repair Cost in Malaysia: 2026 Price List",
+    metaTitle: "iPhone Repair Price List Malaysia 2026 | Fix It Jerry KL",
+    metaDescription:
+      "iPhone repair prices in KL for iPhone 11 to 16: screen RM 250–950, battery RM 180–450, back glass RM 180–450, charging port RM 150–350.",
+    intro:
+      "Most iPhone repairs in Malaysia cost between RM 150 and RM 950, and the two things that set the price are your model and the part that failed. This is our full iPhone repair price list for Kuala Lumpur, from the iPhone 11 to the iPhone 16 Pro Max, with a quick way to work out which repair you need.",
+    sections: [
+      {
+        heading: "iPhone Repair Price List by Type of Repair",
+        content: [
+          "Screen replacement: RM 250 – RM 950",
+          "Battery replacement: RM 180 – RM 450",
+          "Back glass replacement: RM 180 – RM 450",
+          "Charging port repair: RM 150 – RM 350",
+          "Camera lens glass only: RM 80 – RM 200",
+          "Front camera replacement: RM 120 – RM 300",
+          "Rear camera module, Pro models: RM 300 – RM 550",
+          "Speaker or microphone repair: RM 150 – RM 500",
+          "Face ID repair: RM 250 – RM 600",
+          "Water damage repair: RM 200 – RM 800",
+          "Motherboard (board-level) repair: RM 250 – RM 700",
+          "We confirm the exact price for your model after a free check, before any work starts.",
+        ],
+      },
+      {
+        heading: "iPhone 11 and iPhone 12 repair prices",
+        content: [
+          "iPhone 11 series screen: RM 250 – RM 420",
+          "iPhone 11 series battery: RM 180 – RM 280",
+          "iPhone 12 series screen: RM 280 – RM 480",
+          "iPhone 12 series battery: RM 200 – RM 300",
+          "Back glass, both series: RM 180 – RM 280",
+          "Lightning charging port, both series: RM 150 – RM 280",
+        ],
+      },
+      {
+        heading: "iPhone 13 and iPhone 14 repair prices",
+        content: [
+          "iPhone 13 series screen: RM 300 – RM 550",
+          "iPhone 13 series battery: RM 220 – RM 320",
+          "iPhone 13 series charging port: RM 150 – RM 280",
+          "iPhone 14 series screen: RM 350 – RM 650",
+          "iPhone 14 series battery: RM 250 – RM 380",
+          "iPhone 14 series charging port: RM 180 – RM 300",
+          "Back glass, both series: RM 220 – RM 350",
+        ],
+      },
+      {
+        heading: "iPhone 15 and iPhone 16 repair prices",
+        content: [
+          "iPhone 15 series screen: RM 450 – RM 800",
+          "iPhone 15 series battery: RM 280 – RM 420",
+          "iPhone 15 series USB-C charging port: RM 200 – RM 350",
+          "iPhone 16 series screen: RM 550 – RM 950",
+          "iPhone 16 series battery: RM 300 – RM 450",
+          "iPhone 16 series USB-C charging port: RM 220 – RM 350",
+          "Back glass, both series: RM 280 – RM 450",
+          "iPhone 17 series and iPhone Air: quoted after a free check. Send us your exact model first.",
+        ],
+      },
+      {
+        heading: "Which repair does your iPhone need?",
+        content: [
+          "Cracked front glass, lines, black patches or dead touch: screen replacement.",
+          "Drains fast, shuts down early, or Battery Health shows below 80%: battery replacement.",
+          "Cable feels loose or only charges at an angle: charging port. Ask us to clean out the lint first, because that often fixes it.",
+          "Photos are sharp apart from haze around a crack: lens glass only. Black, shaking or permanently blurry image: camera module.",
+          "Callers can't hear you, or the sound is muffled: speaker or microphone.",
+          "Completely dead after a known-good charger, or got wet: board-level check. Leave it switched off and unplugged until we've seen it.",
+        ],
+      },
+      {
+        heading: "Why two shops quote different prices for the same iPhone",
+        content: [
+          "Screen grade. An aftermarket LCD costs the least, and a soft OLED or original-grade panel costs the most. Ask which one the quote covers.",
+          "Base or Pro. Pro and Pro Max parts sit at the top of each range.",
+          "Hidden damage. A bent frame or a damaged wireless charging coil adds to a back glass or screen job.",
+          "Warranty. Ask how long it lasts and get it in writing. Our screens and batteries come with a 90-day workmanship warranty.",
+        ],
+      },
+      {
+        heading: "Is your iPhone worth repairing?",
+        content: [
+          "Look up what your model sells for used. If the repair costs less than half of that, fixing it usually makes sense.",
+          "iPhone 13 and newer: a single screen, battery or port repair is normally worth it.",
+          "iPhone 11 and 12: a battery is good value. For a screen, start with the lower-cost panel options.",
+          "Two or more faults, or water damage on an older model: ask for one combined quote before you decide.",
+          "Still under Apple warranty or AppleCare+: go to Apple first.",
+        ],
+      },
+      {
+        heading: "How long does an iPhone repair take in KL?",
+        content:
+          "Screens and batteries usually take 30 to 60 minutes. Charging ports take 30 minutes to 2 hours, and back glass takes 2 to 3 hours. Face ID repairs need 1 to 2 days, and water damage needs 1 to 3 days. WhatsApp us your exact model and a photo of the damage, and we'll check that the part is in stock at the branch nearest you before you travel.",
+      },
+    ],
+    relatedServices: [
+      { label: "iPhone Screen Replacement Cost Guide", href: "/guides/iphone-screen-replacement-cost-malaysia" },
+      { label: "iPhone Battery Replacement Cost Guide", href: "/guides/iphone-battery-replacement-cost-malaysia" },
+      { label: "iPhone Back Glass Cost Guide", href: "/guides/iphone-back-glass-replacement-cost-malaysia" },
+      { label: "iPhone Charging Port Cost Guide", href: "/guides/iphone-charging-port-repair-cost-malaysia" },
+      { label: "All iPhone Repairs in KL", href: "/iphone" },
     ],
   },
   {
@@ -2259,6 +2369,7 @@ export const guides = [
       { label: "iPhone 15 Screen Replacement Cost Guide", href: "/guides/iphone-15-screen-replacement-cost-malaysia" },
       { label: "iPhone 14 Screen Replacement Cost Guide", href: "/guides/iphone-14-screen-replacement-cost-malaysia" },
       { label: "iPhone 16 Screen Replacement Cost Guide", href: "/guides/iphone-16-screen-replacement-cost-malaysia" },
+      { label: "iPhone Repair Price List", href: "/guides/iphone-repair-cost-malaysia" },
       { label: "All iPhone Repairs", href: "/iphone" },
     ],
   },
@@ -4161,6 +4272,7 @@ export const guides = [
     relatedServices: [
       { label: "Phone Repair Areas We Cover", href: "/phone-repair" },
       { label: "iPhone Repair KL", href: "/iphone" },
+      { label: "iPhone Repair Price List", href: "/guides/iphone-repair-cost-malaysia" },
       { label: "Samsung Repair KL", href: "/samsung" },
       { label: "MacBook Repair KL", href: "/macbook" },
     ],
@@ -4895,6 +5007,8 @@ export const guides = [
       { label: "iPhone 15 Charging Port Repair", href: "/iphone/15/charging-port-repair" },
       { label: "iPhone 14 Charging Port Repair", href: "/iphone/14/charging-port-repair" },
       { label: "iPhone 13 Charging Port Repair", href: "/iphone/13/charging-port-repair" },
+      { label: "iPhone Repair Price List", href: "/guides/iphone-repair-cost-malaysia" },
+      { label: "iPhone Battery Replacement Cost Guide", href: "/guides/iphone-battery-replacement-cost-malaysia" },
     ],
   },
 ];
