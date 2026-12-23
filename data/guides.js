@@ -1415,6 +1415,7 @@ export const guides = [
       { label: "Tablet Screen Repair", href: "/devices/tablet/lcd-screen-touchscreen" },
       { label: "Tablet Battery Replacement", href: "/devices/tablet/battery" },
       { label: "iPad Water Damage Repair", href: "/devices/tablet/water-damage" },
+      { label: "iPad Mini Repair Cost Guide", href: "/guides/ipad-mini-repair-cost-malaysia" },
       { label: "iPad Pro Screen Replacement Cost Guide", href: "/guides/ipad-pro-screen-replacement-cost-malaysia" },
       { label: "iPad Air Repair Cost Guide", href: "/guides/ipad-air-repair-cost-malaysia" },
       { label: "iPad 9th & 10th Gen Repair Cost Guide", href: "/guides/ipad-9th-10th-gen-repair-cost-malaysia" },
@@ -1664,6 +1665,95 @@ export const guides = [
       { label: "iPad 10th Gen Battery Replacement", href: "/ipad/10th-gen/battery-replacement" },
       { label: "iPad Screen Repair Cost Guide", href: "/guides/ipad-screen-repair-cost-malaysia" },
       { label: "iPad Battery Replacement Cost Guide", href: "/guides/ipad-battery-replacement-cost-malaysia" },
+      { label: "All iPad Repairs", href: "/ipad" },
+    ],
+  },
+  {
+    slug: "ipad-mini-repair-cost-malaysia",
+    category: "cost-guide",
+    datePublished: "2026-12-24",
+    dateModified: "2026-12-24",
+    title: "iPad Mini Screen and Battery Cost in Malaysia (2026)",
+    metaTitle: "iPad Mini Repair Price Malaysia 2026 | Fix It Jerry KL",
+    metaDescription:
+      "iPad Mini 6 screen replacement in Malaysia costs RM 350–550 and a battery RM 280–420. What to expect for the Mini 4, 5 and 7, plus repair time in KL.",
+    intro:
+      "The iPad Mini gets carried around like a phone, so it gets dropped like one too. The other common problem is age: plenty of Mini 4 and Mini 5 tablets still work well apart from a tired battery. Here's what a screen and a battery cost for the iPad Mini in Malaysia, what changes between generations, and how to tell which repair yours needs.",
+    sections: [
+      {
+        heading: "iPad Mini Repair Cost in Malaysia",
+        content: [
+          "iPad Mini 6 (8.3-inch, 2021) screen: RM 350 – RM 550",
+          "iPad Mini 6 battery: RM 280 – RM 420",
+          "iPad Mini 6 charging port (USB-C): RM 200 – RM 400",
+          "Water damage repair: RM 250 – RM 700, quoted after a free check",
+          "iPad Mini 7 (A17 Pro, 2024), Mini 5, Mini 4 and older: quoted after a free check, because part prices and stock vary. You get the price before any work starts.",
+        ],
+      },
+      {
+        heading: "Which iPad Mini do you have?",
+        content: [
+          "Open Settings > General > About and read the model name.",
+          "No home button and a USB-C port: Mini 6 or Mini 7. They look almost the same, so check the model name before you ask for a price.",
+          "Home button and a Lightning port: Mini 5 or older.",
+          "If the iPad won't turn on, send us the model number printed in small text on the back. It starts with the letter A.",
+        ],
+      },
+      {
+        heading: "Why the generation changes the screen price",
+        content: [
+          "The Mini 4, 5, 6 and 7 have laminated displays. The glass, touch layer and LCD are bonded together, so even a small crack usually means replacing the full display.",
+          "The Mini 1, 2 and 3 have a separate front glass. If the picture underneath is still clean, the glass alone can often be replaced.",
+          "The Mini 3, 4 and 5 have Touch ID in the home button, and the button is paired to that iPad. We move your original button to the new screen so Touch ID can keep working.",
+          "The Mini 6 and 7 have Touch ID in the top button, which stays in the frame during a screen swap.",
+        ],
+      },
+      {
+        heading: "Screen or battery? Signs to look for",
+        content: [
+          "Cracks, lines, colour patches, or a black display while you can still hear sound: the screen.",
+          "Dead spots or taps that register by themselves after a drop: usually the screen.",
+          "Loses charge overnight on standby, or shuts down with 20% or more showing: the battery.",
+          "The screen is lifting along one edge: the battery may be swelling and pushing it up. Stop charging the iPad, don't press the screen back down, and bring it in soon.",
+          "Charges only when the cable sits at an angle: often lint in the port, sometimes a worn port.",
+        ],
+      },
+      {
+        heading: "Quick checks before you book",
+        content: [
+          "Look at Settings > Battery first. If one app is using most of the charge, close or update it and watch the battery for a day.",
+          "Try another cable and charger, and check the port for lint with a torch.",
+          "Force restart a Mini 6 or 7: press the volume button closest to the top button, then the other volume button, then hold the top button until the Apple logo shows.",
+          "Force restart a Mini 5 or older: hold the home button and the top button together until the Apple logo shows.",
+          "Back up to iCloud or a computer if the screen still responds. A screen or battery repair doesn't erase your data, but a backup is worth having before any repair.",
+        ],
+      },
+      {
+        heading: "How the repair works",
+        content: [
+          "We check touch, cameras, speakers, charging, Touch ID and the frame first. A bent frame can crack a new screen, so we tell you if it changes the quote.",
+          "The display is warmed to soften the adhesive, then lifted slowly. The battery sits underneath and is glued to the frame, so both repairs start the same way.",
+          "The new part goes in and the display is sealed down with fresh adhesive.",
+          "We test touch across the whole screen, brightness, Touch ID and charging before you collect it. If you use an Apple Pencil, bring it along and we'll test that too.",
+        ],
+      },
+      {
+        heading: "Is an iPad Mini worth repairing?",
+        content:
+          "For a Mini 6 or 7, usually yes. A new battery or screen costs far less than another Mini, and both still run current apps well. A Mini 5 with a weak battery is often worth fixing too. For a Mini 4 or older, think about what you use it for. Those models no longer get new iPadOS versions, so some apps will stop updating. A battery can still make sense for reading and video, while a full screen replacement may cost close to what the tablet is worth. If both parts need replacing, ask for one quote, since the screen has to come off for either job.",
+      },
+      {
+        heading: "How long does it take?",
+        content:
+          "Most Mini 6 screens take 1 to 3 hours. Batteries are same day in most cases. Parts for the Mini 7 and the older models may need to be ordered, so WhatsApp us your exact model and we'll confirm stock before you come in.",
+      },
+    ],
+    relatedServices: [
+      { label: "iPad Mini 6 Screen Replacement", href: "/ipad/mini-6/screen-replacement" },
+      { label: "iPad Mini 6 Battery Replacement", href: "/ipad/mini-6/battery-replacement" },
+      { label: "iPad Screen Repair Cost Guide", href: "/guides/ipad-screen-repair-cost-malaysia" },
+      { label: "iPad Battery Replacement Cost Guide", href: "/guides/ipad-battery-replacement-cost-malaysia" },
+      { label: "iPad Air Repair Cost Guide", href: "/guides/ipad-air-repair-cost-malaysia" },
       { label: "All iPad Repairs", href: "/ipad" },
     ],
   },
@@ -3008,6 +3098,7 @@ export const guides = [
       { label: "iPad 9th Gen Battery Replacement", href: "/ipad/9th-gen/battery-replacement" },
       { label: "iPad Air M1 Battery Replacement", href: "/ipad/air-m1/battery-replacement" },
       { label: "iPad Pro 11 Battery Replacement", href: "/ipad/pro-11-m1/battery-replacement" },
+      { label: "iPad Mini Repair Cost Guide", href: "/guides/ipad-mini-repair-cost-malaysia" },
       { label: "iPad Pro Screen Replacement Cost Guide", href: "/guides/ipad-pro-screen-replacement-cost-malaysia" },
       { label: "iPad Air Repair Cost Guide", href: "/guides/ipad-air-repair-cost-malaysia" },
       { label: "iPad 9th & 10th Gen Repair Cost Guide", href: "/guides/ipad-9th-10th-gen-repair-cost-malaysia" },
