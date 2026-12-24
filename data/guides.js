@@ -3043,6 +3043,98 @@ export const guides = [
       { label: "MacBook Air M1 Battery Replacement", href: "/macbook/air-m1/battery-replacement" },
       { label: "MacBook Air M2 Battery Replacement", href: "/macbook/air-m2/battery-replacement" },
       { label: "MacBook Pro 14 Battery Replacement", href: "/macbook/pro-14-m1-pro/battery-replacement" },
+      { label: "MacBook Air Battery Cost Guide", href: "/guides/macbook-air-battery-replacement-cost-malaysia" },
+      { label: "All MacBook Repairs", href: "/macbook" },
+    ],
+  },
+  {
+    slug: "macbook-air-battery-replacement-cost-malaysia",
+    category: "cost-guide",
+    datePublished: "2026-12-25",
+    dateModified: "2026-12-25",
+    title: "MacBook Air Battery Cost in Malaysia (2026)",
+    metaTitle: "MacBook Air Battery Price Malaysia 2026 | Fix It Jerry KL",
+    metaDescription:
+      "MacBook Air battery replacement in Malaysia: RM 350–500 for the M1, RM 400–600 for the M2 and M3. How to check your model, cycle count and swelling.",
+    intro:
+      "A MacBook Air that used to last all day and now needs its charger by lunch probably has a worn battery. The price depends on which Air you own, and several of them look nearly identical. Here's the cost by model in Malaysia, how to identify yours, and how to confirm the battery is the problem before you pay for one.",
+    sections: [
+      {
+        heading: "MacBook Air Battery Replacement Cost in Malaysia",
+        content: [
+          "MacBook Air M1 (13-inch, 2020): RM 350 – RM 500",
+          "MacBook Air M2 (13-inch and 15-inch): RM 400 – RM 600",
+          "MacBook Air M3 (13-inch and 15-inch): RM 400 – RM 600",
+          "MacBook Air M4 and newer: quoted after a free check, because part prices and stock vary.",
+          "Intel MacBook Air (2017, 2018, 2019 and early 2020): quoted after a free check. You get the price before any work starts.",
+        ],
+      },
+      {
+        heading: "Which MacBook Air do you have?",
+        content: [
+          "Click the Apple menu, then About This Mac. The chip and the year are listed there.",
+          "If it won't turn on, read the small print on the bottom case. The model number starts with the letter A.",
+          "A2337 is the M1. A2681 is the 13-inch M2, and A2941 is the 15-inch M2.",
+          "A3113 is the 13-inch M3, and A3114 is the 15-inch M3.",
+          "A3240 is the 13-inch M4, and A3241 is the 15-inch M4.",
+          "A1466 covers the older silver Air up to 2017. A1932 and A2179 are the Intel Retina models from 2018 to early 2020.",
+        ],
+      },
+      {
+        heading: "Check the battery health and cycle count",
+        content: [
+          "Open System Settings > Battery and look at Battery Health. Click the info button beside it to see the maximum capacity on M-series models.",
+          "Service Recommended means macOS has found that the battery holds less charge than it should, or isn't working normally.",
+          "For the cycle count, hold Option, click the Apple menu, choose System Information, then select Power.",
+          "Apple rates MacBook Air batteries for 1,000 cycles. A battery can also wear out earlier from heat and age, so a low count doesn't rule it out.",
+        ],
+      },
+      {
+        heading: "Signs your MacBook Air needs a new battery",
+        content: [
+          "It drops from full to empty in two or three hours of browsing or documents.",
+          "It shuts down with 20% or 30% still showing.",
+          "It only works while plugged in.",
+          "The trackpad is stiff, raised, or has stopped clicking.",
+          "The bottom case bulges, or the laptop rocks on a flat table. The battery may be swelling, so shut it down, unplug it and bring it in soon.",
+        ],
+      },
+      {
+        heading: "Rule these out first",
+        content: [
+          "Open Activity Monitor and click the Energy tab. One stuck app or browser tab can drain a healthy battery.",
+          "If charging stops at 80%, check the charging settings under Battery. macOS can hold the charge there on purpose to slow down wear.",
+          "Try another USB-C cable and charger. On an M2 or later Air, test both MagSafe and a USB-C port.",
+          "If it won't charge from any port with a charger you know works, the fault may be the port or the logic board. We check this before replacing a battery.",
+        ],
+      },
+      {
+        heading: "How the replacement works",
+        content: [
+          "We check the battery reading, charging, trackpad and keyboard, and look for signs of liquid.",
+          "The bottom case comes off and the battery is disconnected.",
+          "On Retina and M-series models the battery is held down with adhesive, so the cells are released slowly to avoid bending them. On the 2017 Air it's held by screws.",
+          "The new battery goes in, the connector is seated, and we test charging, the trackpad and the battery reading in macOS.",
+          "Your files stay where they are, since storage is a separate part. A Time Machine backup before any repair is still a good habit.",
+        ],
+      },
+      {
+        heading: "Is a MacBook Air worth a new battery?",
+        content:
+          "For an M1, M2 or M3 that otherwise runs well, usually yes. These machines are still quick for everyday work, and a battery costs far less than a new laptop. For a 2017 or other Intel Air, consider how you use it. A battery makes sense for writing, browsing and video. If it's already slow, or the screen or keyboard also needs work, ask for one quote covering everything and compare that with a newer used Air.",
+      },
+      {
+        heading: "How long does it take?",
+        content:
+          "Most MacBook Air batteries are done the same day or the next day once the part is in stock. Badly swollen batteries need extra care to remove. WhatsApp us your model number first and we'll confirm the price and stock before you come in.",
+      },
+    ],
+    relatedServices: [
+      { label: "MacBook Air M1 Battery Replacement", href: "/macbook/air-m1/battery-replacement" },
+      { label: "MacBook Air M2 Battery Replacement", href: "/macbook/air-m2/battery-replacement" },
+      { label: "MacBook Air M3 Battery Replacement", href: "/macbook/air-m3/battery-replacement" },
+      { label: "MacBook Battery Replacement Cost Guide", href: "/guides/macbook-battery-replacement-cost-malaysia" },
+      { label: "MacBook Screen Repair Cost Guide", href: "/guides/macbook-screen-repair-cost-malaysia" },
       { label: "All MacBook Repairs", href: "/macbook" },
     ],
   },
