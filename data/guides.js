@@ -3044,6 +3044,7 @@ export const guides = [
       { label: "MacBook Air M2 Battery Replacement", href: "/macbook/air-m2/battery-replacement" },
       { label: "MacBook Pro 14 Battery Replacement", href: "/macbook/pro-14-m1-pro/battery-replacement" },
       { label: "MacBook Air Battery Cost Guide", href: "/guides/macbook-air-battery-replacement-cost-malaysia" },
+      { label: "MacBook Pro Battery Cost Guide", href: "/guides/macbook-pro-battery-replacement-cost-malaysia" },
       { label: "All MacBook Repairs", href: "/macbook" },
     ],
   },
@@ -3135,6 +3136,101 @@ export const guides = [
       { label: "MacBook Air M3 Battery Replacement", href: "/macbook/air-m3/battery-replacement" },
       { label: "MacBook Battery Replacement Cost Guide", href: "/guides/macbook-battery-replacement-cost-malaysia" },
       { label: "MacBook Screen Repair Cost Guide", href: "/guides/macbook-screen-repair-cost-malaysia" },
+      { label: "All MacBook Repairs", href: "/macbook" },
+    ],
+  },
+  {
+    slug: "macbook-pro-battery-replacement-cost-malaysia",
+    category: "cost-guide",
+    datePublished: "2026-12-26",
+    dateModified: "2026-12-26",
+    title: "MacBook Pro Battery Cost in Malaysia (2026)",
+    metaTitle: "MacBook Pro Battery Price Malaysia 2026 | Fix It Jerry KL",
+    metaDescription:
+      "MacBook Pro battery replacement in Malaysia: RM 400–600 for the 13-inch, RM 500–750 for the 14-inch, RM 600–900 for the 16-inch. Check your model.",
+    intro:
+      "MacBook Pro battery prices follow the screen size. A 13-inch M1 costs less to do than a 16-inch, which carries a much larger pack. Here's the cost for each size in Malaysia, the model numbers to match against your own machine, and the checks worth doing before you pay for a battery.",
+    sections: [
+      {
+        heading: "MacBook Pro Battery Replacement Cost in Malaysia",
+        content: [
+          "MacBook Pro 13-inch (M1 and M2): RM 400 – RM 600",
+          "MacBook Pro 14-inch (M1 to M4 series): RM 500 – RM 750",
+          "MacBook Pro 16-inch (M1 to M4 series): RM 600 – RM 900",
+          "MacBook Pro M5 and newer: quoted after a free check, because part prices and stock vary.",
+          "Intel MacBook Pro (13-inch, 15-inch and 16-inch): quoted after a free check. You get the price before any work starts.",
+        ],
+      },
+      {
+        heading: "Which MacBook Pro do you have?",
+        content: [
+          "Click the Apple menu, then About This Mac to see the chip, screen size and year. If the laptop is dead, read the A-number printed on the bottom case.",
+          "13-inch: A2338 is used for both the M1 and the M2.",
+          "14-inch: A2442 is the M1 Pro or Max, A2779 is the M2 Pro or Max, A2918 is the M3, A2992 is the M3 Pro or Max, A3112 is the M4, A3401 is the M4 Pro, and A3185 is the M4 Max.",
+          "16-inch: A2485 is the M1 Pro or Max, A2780 is the M2 Pro or Max, A2991 is the M3 Pro or Max, A3403 is the M4 Pro, and A3186 is the M4 Max.",
+          "Intel: A1706, A1708, A1989, A2159, A2289 and A2251 are 13-inch models. A1707 and A1990 are 15-inch, and A2141 is the 16-inch from 2019.",
+        ],
+      },
+      {
+        heading: "Why the 16-inch costs more",
+        content:
+          "It comes down to the size of the pack. The 13-inch M1 has a 58.2Wh battery, the 14-inch has about 70Wh, and the 16-inch has close to 100Wh. A bigger pack costs more as a part, and there is more glued-down battery to release from the case.",
+      },
+      {
+        heading: "Check the battery before you book",
+        content: [
+          "Go to System Settings > Battery and read the Battery Health line. Service Recommended means the battery holds less charge than it should or isn't working normally.",
+          "On M-series models, click the info button beside Battery Health to see the maximum capacity as a percentage.",
+          "To find the cycle count, hold Option, click the Apple menu, open System Information and choose Power. Apple rates these batteries for 1,000 cycles.",
+          "Heavy work drains a healthy battery too. Video exports, code builds and 3D apps can empty a MacBook Pro in a few hours, so judge it on a light day of browsing and documents.",
+        ],
+      },
+      {
+        heading: "Signs your MacBook Pro needs a new battery",
+        content: [
+          "Light work now lasts two or three hours on a full charge.",
+          "It switches off with plenty of charge still showing.",
+          "It shuts down the moment you unplug the charger.",
+          "The trackpad feels stiff, sits higher on one side, or has stopped clicking.",
+          "The lid no longer closes flat or the bottom case bulges. That points to swelling, so shut it down, unplug it and bring it in soon.",
+        ],
+      },
+      {
+        heading: "When the battery isn't the fault",
+        content: [
+          "Charging that pauses at 80% is often macOS protecting the battery. Look at the charging settings under Battery.",
+          "A low-watt phone charger can lose ground while you work. Test with the charger that came with the laptop.",
+          "On a 14-inch or 16-inch M-series model, try MagSafe and then a USB-C port. If only one works, the fault is probably that port or its cable.",
+          "If it won't charge from any port, the logic board may be involved. We test for this first so you don't buy a battery you don't need.",
+        ],
+      },
+      {
+        heading: "How the replacement works",
+        content: [
+          "We record the battery reading, then test charging, the keyboard and the trackpad.",
+          "The bottom case comes off and the battery is disconnected from the logic board.",
+          "The old cells are glued in, so the adhesive is softened and each one is lifted slowly.",
+          "The new battery is fitted and connected, then we run a charge test and check the reading in macOS.",
+          "Your files stay on the laptop because storage is separate from the battery. Run a Time Machine backup beforehand if the machine still turns on.",
+        ],
+      },
+      {
+        heading: "Is it worth replacing?",
+        content:
+          "For any M-series MacBook Pro that runs well, usually yes. Even the M1 models still handle editing and development work, and the battery is a small part of what a replacement laptop costs. Intel models need more thought. If yours runs hot, feels slow, or also has a keyboard or screen fault, ask for one quote covering everything and compare it with the price of a used M1 or M2.",
+      },
+      {
+        heading: "How long does it take?",
+        content:
+          "Usually the same day or the next day once the part is in stock. A badly swollen battery takes longer to remove safely. WhatsApp us the A-number from the bottom case and we'll confirm the price and stock before you travel.",
+      },
+    ],
+    relatedServices: [
+      { label: "MacBook Pro 13 M1 Battery Replacement", href: "/macbook/pro-13-m1/battery-replacement" },
+      { label: "MacBook Pro 14 M1 Pro Battery Replacement", href: "/macbook/pro-14-m1-pro/battery-replacement" },
+      { label: "MacBook Pro 16 M2 Pro Battery Replacement", href: "/macbook/pro-16-m2-pro/battery-replacement" },
+      { label: "MacBook Battery Replacement Cost Guide", href: "/guides/macbook-battery-replacement-cost-malaysia" },
+      { label: "MacBook Air Battery Cost Guide", href: "/guides/macbook-air-battery-replacement-cost-malaysia" },
       { label: "All MacBook Repairs", href: "/macbook" },
     ],
   },
