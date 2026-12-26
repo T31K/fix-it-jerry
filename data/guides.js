@@ -1369,6 +1369,109 @@ export const guides = [
     ],
   },
   {
+    slug: "ipad-repair-cost-malaysia",
+    category: "cost-guide",
+    datePublished: "2026-12-27",
+    dateModified: "2026-12-27",
+    title: "iPad Repair Cost in Malaysia: 2026 Price List",
+    metaTitle: "iPad Repair Price List Malaysia 2026 | Fix It Jerry KL",
+    metaDescription:
+      "iPad repair prices in KL: screen RM 300–1,200, battery RM 250–650, charging port RM 200–400, water damage RM 250–700. Full list by model and fault.",
+    intro:
+      "Most iPad repairs in Malaysia cost between RM 200 and RM 1,200. A charging port sits at the low end and an iPad Pro screen sits at the top. This is our iPad repair price list for Kuala Lumpur, covering every common fault, plus a quick way to work out which repair yours needs and where to bring it.",
+    sections: [
+      {
+        heading: "iPad Repair Price List by Type of Repair",
+        content: [
+          "Screen replacement: RM 300 – RM 1,200",
+          "Battery replacement: RM 250 – RM 650",
+          "Charging port repair: RM 200 – RM 400",
+          "Camera repair, front or rear: RM 200 – RM 600",
+          "Backlight repair: RM 200 – RM 650",
+          "Water damage repair: RM 250 – RM 700",
+          "Motherboard (board-level) repair: RM 280 – RM 750",
+          "We confirm the exact price for your model after a free check, before any work starts.",
+        ],
+      },
+      {
+        heading: "iPad screen and battery prices by model",
+        content: [
+          "iPad 9th / 10th gen: screen RM 300 – RM 500, battery RM 250 – RM 380",
+          "iPad Mini 6: screen RM 350 – RM 550, battery RM 280 – RM 420",
+          "iPad Air M1 / M2 11-inch: screen RM 400 – RM 700, battery RM 300 – RM 480",
+          "iPad Air M2 13-inch: screen RM 800 – RM 1,200, battery RM 350 – RM 600",
+          "iPad Pro 11-inch (M1 / M2 / M4): screen RM 600 – RM 1,000, battery RM 350 – RM 550",
+          "iPad Pro 12.9-inch / 13-inch (M1 / M2 / M4): screen RM 800 – RM 1,200, battery RM 400 – RM 650",
+          "iPad A16, Mini 7, newer Air and Pro models, and older iPads: quoted after a free check. Send us the model number first.",
+        ],
+      },
+      {
+        heading: "Which repair does your iPad need?",
+        content: [
+          "Cracked glass, lines, colour patches or dead touch: screen replacement.",
+          "Very dark screen, but you can faintly see the picture when you shine a torch at it: backlight. The fault can be in the display or on the board, so we test both before quoting.",
+          "Drains fast, dies overnight or shuts down with charge left: battery.",
+          "Screen edge lifting away from the frame: likely a swollen battery. Stop charging it and bring it in soon.",
+          "Cable feels loose or only charges at an angle: charging port. We clean out the lint first, because that often fixes it.",
+          "Camera app opens to a black screen, or photos never focus: camera module.",
+          "Completely dead with a charger you know works: battery, port or motherboard. This one needs a bench check.",
+        ],
+      },
+      {
+        heading: "Quick checks before you pay for a repair",
+        content: [
+          "Leave a dead iPad on a 20W or stronger charger for an hour. A fully drained iPad can take a while to show anything, especially on a small phone charger.",
+          "Force restart it. With a home button, hold home and the top button until the Apple logo appears. Without one, press volume up, press volume down, then hold the top button.",
+          "Try a second cable, and look into the port with a torch for packed lint.",
+          "Find the model number in Settings > General > About, or in small print on the back. It starts with an A and gets you an accurate quote.",
+          "Back up to iCloud or a computer while the iPad still turns on.",
+        ],
+      },
+      {
+        heading: "iPad water damage: what to do first",
+        content: [
+          "Turn it off and keep it off. Charging a wet iPad is what usually kills the board.",
+          "Wipe the outside dry and take off the case and keyboard.",
+          "Skip the rice and the hair dryer. Neither one reaches the liquid under the screen.",
+          "Bring it in the same day if you can. We open it, clean the board in an ultrasonic bath and check for corrosion under a microscope. Allow 1 to 3 days.",
+        ],
+      },
+      {
+        heading: "Why iPad repairs cost more than people expect",
+        content: [
+          "The screen comes off first for almost every job, even a battery. It is glued down and has to be warmed and lifted slowly.",
+          "The Air, Mini, Pro and 10th gen models have laminated displays, so cracked glass means replacing the whole panel. The 9th gen has separate glass, which keeps its price lower.",
+          "Pro models use mini-LED or OLED panels, and those parts cost the most.",
+          "A bent frame puts pressure on the new screen, so it has to be dealt with first. We check for this before quoting.",
+        ],
+      },
+      {
+        heading: "Is your iPad worth repairing?",
+        content: [
+          "Look up what your model sells for used. If the repair costs less than half of that, fixing it usually makes sense.",
+          "iPad Air, Pro and Mini 6: a single screen, battery or port repair is normally worth it.",
+          "iPad 9th and 10th gen: a battery or port is good value, and a screen usually is too.",
+          "Older iPads with two or more faults: ask for one combined quote before you decide.",
+          "Still under Apple warranty or AppleCare+: go to Apple first.",
+        ],
+      },
+      {
+        heading: "Where to get an iPad repaired near you, and how long it takes",
+        content:
+          "We have four branches in the Klang Valley: Desa ParkCity, Bukit Jalil, Sri Manja in PJ and SS15 Subang Jaya. Screens usually take 1 to 3 hours, and batteries and charging ports take 1 to 2 hours. Backlight work takes 1 to 2 days, and water damage takes 1 to 3 days. WhatsApp us the model number and a photo of the damage, and we'll check that the part is in stock at the branch nearest you before you travel. Screens and batteries come with a 90-day workmanship warranty.",
+      },
+    ],
+    relatedServices: [
+      { label: "iPad Screen Repair Cost Guide", href: "/guides/ipad-screen-repair-cost-malaysia" },
+      { label: "iPad Battery Replacement Cost Guide", href: "/guides/ipad-battery-replacement-cost-malaysia" },
+      { label: "iPad Pro Screen Replacement Cost Guide", href: "/guides/ipad-pro-screen-replacement-cost-malaysia" },
+      { label: "iPad Air Repair Cost Guide", href: "/guides/ipad-air-repair-cost-malaysia" },
+      { label: "iPad 9th & 10th Gen Repair Cost Guide", href: "/guides/ipad-9th-10th-gen-repair-cost-malaysia" },
+      { label: "iPad Mini Repair Cost Guide", href: "/guides/ipad-mini-repair-cost-malaysia" },
+      { label: "All iPad Repairs in KL", href: "/ipad" },
+    ],
+  },
+  {
     slug: "ipad-screen-repair-cost-malaysia",
     category: "cost-guide",
     datePublished: "2026-03-09",
@@ -1412,6 +1515,7 @@ export const guides = [
       },
     ],
     relatedServices: [
+      { label: "iPad Repair Price List", href: "/guides/ipad-repair-cost-malaysia" },
       { label: "Tablet Screen Repair", href: "/devices/tablet/lcd-screen-touchscreen" },
       { label: "Tablet Battery Replacement", href: "/devices/tablet/battery" },
       { label: "iPad Water Damage Repair", href: "/devices/tablet/water-damage" },
@@ -3283,6 +3387,7 @@ export const guides = [
       },
     ],
     relatedServices: [
+      { label: "iPad Repair Price List", href: "/guides/ipad-repair-cost-malaysia" },
       { label: "iPad 9th Gen Battery Replacement", href: "/ipad/9th-gen/battery-replacement" },
       { label: "iPad Air M1 Battery Replacement", href: "/ipad/air-m1/battery-replacement" },
       { label: "iPad Pro 11 Battery Replacement", href: "/ipad/pro-11-m1/battery-replacement" },
@@ -4552,6 +4657,7 @@ export const guides = [
       { label: "Phone Repair Areas We Cover", href: "/phone-repair" },
       { label: "iPhone Repair KL", href: "/iphone" },
       { label: "iPhone Repair Price List", href: "/guides/iphone-repair-cost-malaysia" },
+      { label: "iPad Repair Price List", href: "/guides/ipad-repair-cost-malaysia" },
       { label: "Samsung Repair KL", href: "/samsung" },
       { label: "MacBook Repair KL", href: "/macbook" },
     ],
